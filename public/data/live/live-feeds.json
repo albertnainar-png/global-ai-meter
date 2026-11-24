@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T14:39:50.313559+00:00",
+  "generatedAt": "2026-11-24T14:53:02.400833+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,64 +7,82 @@
   },
   "items": [
     {
-      "title": "Adding One More Agent: How AI Team Size and Formation Shape Productivity and Diversity in Human-AI Brainstorming Teams",
-      "url": "https://arxiv.org/abs/2611.26663",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "SAMA: Training-Free Consensus Ridge Tracking for Camera-Based Heart Rate on Five Public Datasets",
+      "url": "https://arxiv.org/abs/2611.28185",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
-      "url": "https://arxiv.org/abs/2611.26717",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "torchtsetlin: Fast, Interpretable Tsetlin Machines for PyTorch",
+      "url": "https://arxiv.org/abs/2611.28195",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-      "url": "https://arxiv.org/abs/2611.26722",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
+      "url": "https://arxiv.org/abs/2611.28197",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "ChatAtom: A Multi-Agent LLM System for Molecular Dynamics Simulation and Visualization",
-      "url": "https://arxiv.org/abs/2611.26782",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
+      "url": "https://arxiv.org/abs/2611.28202",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&E and mIF",
-      "url": "https://arxiv.org/abs/2611.26794",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling",
+      "url": "https://arxiv.org/abs/2611.28239",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Memorization and Generalization in Generative Models: A Perspective From Energy-based Modeling and Associative Memory",
-      "url": "https://arxiv.org/abs/2611.26797",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2611.28244",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs",
-      "url": "https://arxiv.org/abs/2611.26870",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "A Nepali-Accented English Evaluation Dataset for Automatic Speech Recognition",
+      "url": "https://arxiv.org/abs/2611.28263",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Towards Robust Partial-Edit Deepfake Localization: An edit and Generator Conditioned Analysis",
-      "url": "https://arxiv.org/abs/2611.26903",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "Temporal Logic Tensor Networks: Foundations of Temporal Reasoning in Neural Networks",
+      "url": "https://arxiv.org/abs/2611.28277",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers",
-      "url": "https://arxiv.org/abs/2611.26906",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "Specialized Large Language Models for Markovian Reasoning: Structural Cache Compression, Transition Pretraining, and Dual-Loop Transformers",
+      "url": "https://arxiv.org/abs/2611.28285",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress",
-      "url": "https://arxiv.org/abs/2611.26910",
-      "publishedAt": "Mon, 23 Nov 2026 00:00:00 -0500",
+      "title": "Feedback-Driven Prompt Refinement for Educational AI: Affective Trajectory Estimation and Bloom's Taxonomy Classification",
+      "url": "https://arxiv.org/abs/2611.28293",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 -0500",
       "source": "arxiv_ai"
+    },
+    {
+      "title": "Behrend to launch new AI research center - The Pennsylvania State University",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM3Z4YmdHMG9YTHpheE5xQl9SXzZpV2xxM1FfRmhQSzh5WmE4VzZuY2pvN244S2o3bERYSFYyTXBqd0w3a1JYRWROdnVHZXF3LUxPRjV0SERfUy1tZThSTmxoVmdaWm45Q1NMOHo0LWtyRGZPcnBBQ3JTZ2wtNmVIM1Bn?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:25:57 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Journalism in the age of AI: what kind of future do we want? - The London School of Economics and Political Science",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVl6cFJLbzg2Z09ocmNoTjRWRFZaS0NtcU9QbEtuWWRESkthQlNjVEg5YlQ0VEpKTGdWekI3bkFvb09jTGNXd19NN090VGhHQV9JTWNuc1JQVnA3NnVkWmVOYWdEeVpXVFJ3V0c2LXNoSk9RYUo2WEo5NDVrNDhBM1BkVXctclhPcWJzUEVEbHFObTg?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 12:08:02 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "University of Indianapolis Receives $8.5 Million Grant for AI and Human Performance Center - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3haSXdIOUotRmFCa3FxQkdtOEI3SDY4S2J4NlF4UEYxQXV3YWFVQjlvTkZUbkNLa3RSRWg0YlM4WmJHNGZHU2JvQ3RuSHZZR3FzX2dDTm5oQVRRbk1FbHhPY214Y0hlNi1JSmdOaEFMSFdOSnEzY05yd1pveGtubm1lcldabFRQd1lMUFBnRWN5cnJtaU9Fbng5X2I?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 03:53:48 GMT",
+      "source": "google_news_ai_research"
     },
     {
       "title": "Artificial Intelligence at Amgen – Two Use Cases - Emerj Artificial Intelligence Research",
@@ -79,51 +97,33 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Artificial intelligence adoption and occupational well-being in higher education management: evidence from universities in Guangzhou - Frontiers",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nQ2w3VHUxSWdFVEZfVExlNGJaWUszOURZQWpxb0l1MlZFYXJZVXl4LUM2aWpZcDB1UjNuM2czUXJWUjFfVmZTRjd2YTZlSmtiWlRjaTNJcjJWU21fOWFQcFJGc2ZPRGZ3VUhGejBPYXI?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 10:31:26 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good - Governor Kathy Hochul (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVdqNHRVcGw2amM1QVZ4SkxNZzNtdTBmb0JZdkNMYXZTRlZia0tJdDVTWHVoNnJBUWFlcUtjQXQ4NGZYMEZKNEkyUi02eWcwN214QTdtOWdRVkxUS0lobmY3SklZUUthR05TWnJUcGZXampFbjU0b0NqTGVxazJsS0phSjB1d0R0QjdDd0ppQW5hck82WTNCdEt1LVZxc0ZacFhONnE1V1pvRS1TM3JZRkY2dDZMV2RTNkE?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 21:34:26 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Five policy planks to prepare U.S. workers for dislocation caused by artificial intelligence - Equitable Growth",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2lNZ00ybkduSU5oYTBpa1FmajVOMjZ3bHVQNFNpcjdxczFiNDdHd2p2VHFUYkQ1OEkyWGVFcnJUR1NISi13Z3dUVUNHVzZtOXM3TVI4anRiMGRqM1dRbDRpSGtCOFUyeHZLdXVZblNXN0F1Y2xrTGN4eWhjUGkzZ211cVpwdjFvUHgyOXN0S05yOG1xS2pYQmU2bkFTd0FEbUQxNVZ6bGdGY3NubERnZTVya1ZqTHJZUTU0cEhjUUEydUdVb1kyd3pqR1Z1TS04?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 10:47:37 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Lumexa Imaging Appoints Dr. Ayis Pyrros as New Chief Clinical Artificial Intelligence Officer - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVExlbEFkNThWNXFfNFJwUkFkLUtzQWVYemJlaDEyenRlS2dfZDB2c0ZNblV6bGNBbmJrZ2UzMUxEdDBvM0RnS0cwWndoem9HaFZkOVUydHg2SDJYa2J1Rml3U1R0V3VOWVdQelRtTzNpRkFzNEtwY2xWVGtMd1pVYmhwd1Y1T1E4amZmb0FMV2FyTmRpbUNyNkczMA?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 12:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
       "title": "AI may not work like the human brain after all, scientists discover - ScienceDaily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yaS1OaGZZX0NqZndfaW1HQ01LQmZxU0lIaUhmTVdEdFZPSVpJUlVudjBFVFR2eFdmY3F6U2FTbThfbU9lOE5kUmowYUJuOUl5d1c3TEM3dWxsUG9WQUFVZVB6dkFSTDk4eWFOTHhPWQ?oc=5",
       "publishedAt": "Sat, 21 Nov 2026 15:25:56 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "AI-driven sensor detects extremely low concentrations of vitamin C - News-Medical",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQldkN25DSHFYalpfbU5VOWRzcUNvVF8tSWZlUVVBVzkweUQ1N29aZ3IyVU9QNHU0QmQ5TGI0SXhzd3BpcmRWRXgta21JdXFEeVRpOFZVaGVuRFpDRHQ4Z2NFUV9MbjJtMktrZkVYSFZxTTNuTWdycHV0b0NfbGxvU0tGMlZPdFpxZi1yOTlZcEotcm5DcGVBVHRXd0dfMWU4ZWM2QlpNalFUUk53c2hTQWlHX0U?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 12:36:00 GMT",
+      "title": "New platform brings AI agents into Earth science research - China Daily Global Edition",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGVGOVNkRHRxeHpmUnZMaXdQblNwQWFHaG1kSWFFcVprX0V5d2JQT1JSOUlCZEFXODAzZGZSd3dJUzFGNFBHMTlKZWY1Nk40bnVWbGlWclVNYUpuYWpDaWpVeU9wYUVVQjlwaU9HcG9HMVNQbFczMWp2dkhrMVg5TXdR?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 10:19:47 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "GCHQ and Greater Manchester universities launch major new human-AI research centre - The University of Manchester",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSnhfblVRV08yNENoZUdfVWpNWlN6eGkxU1ZKUGd5SEljRmpSeHU2RVhON0F0VjZkenBGS0t2bU91OHgyYUM5UkM1NTdyYVZDWFV5cjFkeFFTXy15NlVLSnljODlBdGRtV0NaVXNEdHgwelJVUmdkX2hZaEtxYUd3MA?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 12:55:16 GMT",
+      "title": "Is AI-generated research putting pressure on STEM-based peer review? - Silicon Republic",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3ZIbHVDVFlMbHREZ3U2OUtra3ZVcm1sMGNFcjI1d0h2ZXlCNmlkRGZJcU8xNjI4eXREeTFuU011aVN3T1ZsOGJHeS16ZjZVaTNvS0FiLUdqSUptb09vajdsR2FNZVIyVl9XTC1SQ1FxVVVVZS1tYVpiUkRPSi0xeGVmbUNLT0l4bTFTTERncW5DWnowR29peDFlYWh4X1JrUk94V1FYZm40QXhQRjYw?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 12:31:21 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Review Finds Medical Education AI Research Concentrated in Middle-Income Countries - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUNVTUxOZFZRTGg5VVV4Y2V2bUdacWk4M2RES2JIQXBWN3N0NzJjUzZ4cHo3Yi1mRDRFRVJoVUFaOWVaNmMwTEZfc0RBeUdBS01CZlZUMUxpdXE5anM4VlBDNE9SRVVtdWRQVjZOZHc4al8zWmZEX1R6YUFiOVlnSzEydll0bzAzVEhNeEJPX2I5eVVQSjNOOXFJMm56bHVtUHdUbkt0QkJuNEU?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 06:09:20 GMT",
+      "title": "Google Search changes raise questions about student AI access - Your Valley",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1VNY0duR2F6OGRSZ180SVcwd0M3VGZmZDZfa216cFYxMXB2VXZvNmV0RGd1dzk0TzROaXJXSXNWVDR0czFBTGdUbW5UNjhvWXBpQXlQalUxZnk2NFpOaUhDVVhQcElBODVyVFRqTVg4UWpHTEd3VU9MUFFJQXFnaDdGeGtCMEZBNFRvcDF6ZWNVbFozUEZvQWFLdTdFUWl0UUpDSDhB?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 11:15:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
+      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
