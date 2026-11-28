@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T13:52:41.417737+00:00",
+  "generatedAt": "2026-11-28T12:59:48.830194+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,81 +7,45 @@
   },
   "items": [
     {
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-      "url": "https://arxiv.org/abs/2611.33303",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-      "url": "https://arxiv.org/abs/2611.33322",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Confidence scores for gated automation of large language models",
-      "url": "https://arxiv.org/abs/2611.33394",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-      "url": "https://arxiv.org/abs/2611.33402",
-      "publishedAt": "Fri, 27 Nov 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
       "title": "A research agenda for integrating artificial intelligence in mitigation scenario workflows - Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUb3JjOFZLXzRBazBrdlVUQzJ6MUJtUlQ0ZF9tVkZRYVBZbmMtSHFTSElmYlhDMFZUUmVIVkdMV3pPTFppVXROVW8wSzZTenRTZGtwZWZfbHE1WktUZ1Qw?oc=5",
       "publishedAt": "Wed, 25 Nov 2026 11:18:40 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Healthcare Professionals Report Favourable Artificial Intelligence Attitudes Despite Specific Anxiety Patterns - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjBiaFZkRk0zWk1odlJPT3E2Vkh1YjBEWFcyQWZCbXo4Szd1Zm5UUXkxNEsyOEh4NWMycV9CNTJFUFd2Z0FmLTd3QmFCMEtudTA5d014WG1NMTd5Mk42b3ZnNGZPbkVoS3hyMEdZcFhjOXVpYVN4R3pVNExyY29zNzA2VTRkQWhEbm1LWVFIUGNlaC1lTVp6WEdyNFNrbDlKNU8yWnIzdDA3M0RyNF9jZGQ0UnBUZGJHVzE5Qkpfd1owUi03Uks2UGxrM3Nha3JG?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 05:10:39 GMT",
+      "title": "How Artificial Intelligence Is Reshaping University Assessment - Al-Fanar Media",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkxBelRJbjMxbWIxbUI0OUhZRkF4WlNnd2xFQmg2anZmZUhnSDQzeFFDNG9kTTZGU1BNXzlyQ2FmQ0VvNUJIcE5BMzhGSHBhV1ZiaEhUN0dlLUZ6cWRjQW5pRHZ2UXRHbXFDakdreXFPSzJIbmZYMjJ1Z1V4ZnhMaGJ5bm42WFd6Y3BwSVJXVEZfdjEtZ2tlMW9HZ2szZw?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 07:17:54 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "The Meat Forum highlights innovation, artificial intelligence and consumer confidence as key to the future of the meat industry - IRTA",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVV93Wng3VmY0ekVFbWxlUktOcTBzSUN0UEhHWHpMdXdleklaOEYzM3pZYWVzamtmUmc4c3BBV2tSS1RJcFE2YU4wc1p2VkFMZVNla3Izb25ZUTVVM0NIY2pPYlREbW8tMWNKbHlyMUtqclQ4V3Ixb05Qd3BVV3ZYN2NXUFFlWEdQNE1kcTkwWXE0U3FmN05sbGVzY2Vvbnl1dXpwZXJ1Wm9LQ3FDZVEtWlhiZmU2cWN0eWJaNDQ3MC1VbEpEY0VCcTRXSkVQSjZiZWJlajhzQ2J5U0NxUnBCN18xNkZYdlpBVExFWXl1SmQ?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 11:46:02 GMT",
+      "title": "Delphi Study Reveals How Artificial Intelligence Reshapes Foundational Human Competencies - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2h4OHU4WktjV05EWFd3dnRWc0hjLUdtelhOSWlhVE1qUnZHOXRodjlkallKaEt6d1FaaHh6bEZzOV9Ec3ZzQU41cmRybU1sb1lzQlRGbW1Ub0xncGhDRVNmRHNKVTNNZHEtMFlRMVhQTDRBYVAtSUxlX3pDR3RaS2FnSDJnYVVLOUhRME0yM2pTeUxDUnAyRjFlM1lNRG1Yd1ZNZUxKbkR2ZUpHeGdVTVdNejA?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 07:48:02 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Manchester Gets $5M Lilly Grant for Academic AI - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjBVdFR5SFNsN0tPZ2VfYnhGOU1xYVg3bDNDZWRCVTdGejI1Rjl5NFRPTDBaZVVEMjVKYWpVNzFvZFZEZnpIMVROWkZKQTlBNV9DWEVjN2w3dzVnVFNUS0lSa0l3a0g0d0lzNXFVQmlCQk5NSUFEVDE3SHY4YV9Ld28zWEFfbzNUTjloM1NTNVBVYllva2tBNHY1MTFraDNZZ1lUUA?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 12:38:08 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
+      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
+      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good - Governor Kathy Hochul (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVdqNHRVcGw2amM1QVZ4SkxNZzNtdTBmb0JZdkNMYXZTRlZia0tJdDVTWHVoNnJBUWFlcUtjQXQ4NGZYMEZKNEkyUi02eWcwN214QTdtOWdRVkxUS0lobmY3SklZUUthR05TWnJUcGZXampFbjU0b0NqTGVxazJsS0phSjB1d0R0QjdDd0ppQW5hck82WTNCdEt1LVZxc0ZacFhONnE1V1pvRS1TM3JZRkY2dDZMV2RTNkE?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -91,39 +55,15 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "From Test Tubes to Artificial Intelligence: How Modern Laboratories Are Changing Scientific Research - FinancialContent",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNLUJhVHJFR21YLU1fRnVZTVRuUkZaeHZzTEg4VV9jazI3NTNoX0dHcGlnMWF0YkxxMDkzejBVb0xWM1FENnpNTzQ5dUJ3SkR5Nm0zcVk5YlBFYmoxT0tEUFRyV0hBbkJXUk00aXlOem52eEYzSnkyMjhSR0xkeGxyTmlnYy1sR3NFajFXSEpZMllQamZib0IxNEF3TEF3dlpGM0t6SHFvRTdVYnpkSXd3Z0lGWWZPdDl6UVpEbHFhZXpzSUNiR2czWGtHbE8wSkZnMlhLNjVKNXFvYVN5SjduRWpJX1ZMelo4LURFOE1xaFMxOUZlMmRnS2JQTDVaUFlyQlVrMW5aRzhXZw?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 06:13:00 GMT",
+      "title": "Artificial Intelligence Helps UGA Researchers Transform Agriculture in Georgia - Morning Ag Clips",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVNDaWRUWjdxU1d2SWR5T0l0Rmg1Vzd0bTZjV1FpY2JRSHN1SFlmTGJ1ME9meVNFQW1BUWhEZTJtSzRJNDJxWVFqams2NTVJN2VjRWYyYkl1XzFqSE11V1RCbmpyRmxVUEhuSGRKS0lBMGZNdGw3QmtXS0pGUkh2dDR4WmYyS25OREMyWTRLZ1RTcWRYTVk4eHp6c0IwOWdhZXh1RjdwdWZiRGNRN040?oc=5",
+      "publishedAt": "Fri, 27 Nov 2026 14:32:36 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "UK HMRC Publishes Empirical Research Report on Public Attitudes Toward AI Customer Support Systems - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWGJmWGlkRndqT0pzVUR1SmJJUHd5YmIwbTRDTHpvbTVaLWtrV3IxbEx0WWo1TldmNGQ3cmRTMzFuUG03M05EOGV5TGt5cTQwcDNKcUo1aXc1V1NTcWo0SHFlUUkwbFNuMGVlTzVHb25rN2JPOFpyUjdYdTZhWS1RcXVn?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 10:22:58 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "QuTech Secures €7.4M Dutch Funding For Citizen-led Quantum Computer Research - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNEpIcjgzZkM3R3RmSWtpME51YVRfNXBhMGUzX1NieGZoR1B4MTR6UkNCSk5HaFhOMm44Z3luNFVLbjNSNW52aG1zaXZaQmo3blNLb3UwMlh1Y29aaHp4MTFSZzQxYXlqV3hDczNOSGZudlZsclFpTzNkY3k?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 10:32:31 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Cary teen uses AI to study kidney cancer, presents research at national conference - WRAL",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmRFLWxVRXFIa0l0VFBOVmtHNDdvU2ZlS0hrUVVTSDAtTGp1LWFPWnhoVE9jRUpYeUNGOC1leGFnMDkxSHZNWm42dDJ1TjBSQ0JJRHhtNWd0U3U5RHVTTldqVnlLUVZLcUl1ZUM0a095eEF5WThQNEJwdVBIUTNBdi1ORUtDS1c2ZXE4Q3RWRzMxcnBadnZjUWtsMlZoU1RF?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 16:34:59 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Strategic dormancy could help clinical AI avoid premature diagnostic closure - News-Medical",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM0R2TDNxbFR0cUx0UG1zQ211S1RoeXI5c1BkZU1LSEpYZ01yNkJSMlZyWmFjNS00dkVwbm9OQncxdTVMQ3I3WDlpTlptV1UxZ205Zjl0cTdFc1J3d2hqSjFmd21IY1dSOXNacWU3cDd5ME9nalNtMEJDMEZlaEFrVGYxUUU2NkFpUjRFQklnVmUxU1daNjBnaHpnTkM4ck1HYTJOUDdwcXI4MkFjZmF0akQxYzZPVVZkOTFPVTNWUEV4UQ?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 01:29:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "UJ researcher earns prestigious Google PhD Fellowship for pioneering AI research - UJ News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzRPRGt6bXFaMkhidjFlbk9kR0ZZRUp6UktEaDV6Q3RLRXNGT204bENBOW9iX24zS2lEdW9TdXhDQXJoUFRoREFlR3BxcExKY1AtY3Z3UGtLSGZfRzRPYVZsaUtVNlc0MW5lOTdPTkRQV0k1cWRSNXp0X2E2dGc4dXRCOVVER0YyQkgxelNmYnZnQWJxWVhfc0M2MXpSME5CRENVbVA0NWVDSnVk?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 07:32:19 GMT",
+      "title": "Mexican and Chinese Universities Expand AI and R&D Cooperation - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT290TkpBVFR4bDR6SEJjSmxWam1WWTk4OFpaN0p3ZFBRdTJ6YlIwUW9FRTJzODJEamZjZjgzVDdnNmdBOGNGLS1iSlA1LVZxSEtQZUZkVlFXejdLaG81VFM3TC1kdnNxQm4tT0YwWVc2aHg4OGdGam5JQlE3Nlg1eE00eHRIa2t3Ul9xZ2hHaUdRVkwtTk1DTDlSbnpqdGN2NWd2V2VDUzk4R1k?oc=5",
+      "publishedAt": "Fri, 27 Nov 2026 16:28:06 GMT",
       "source": "google_news_ai_research"
     }
   ]
