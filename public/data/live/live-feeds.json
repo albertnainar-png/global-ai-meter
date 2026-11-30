@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:25:06.756485+00:00",
+  "generatedAt": "2026-11-30T15:28:34.996418+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,63 +7,123 @@
   },
   "items": [
     {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "url": "https://arxiv.org/abs/2611.35069",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "url": "https://arxiv.org/abs/2611.35158",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "url": "https://arxiv.org/abs/2611.35160",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "url": "https://arxiv.org/abs/2611.35183",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "url": "https://arxiv.org/abs/2611.35187",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+      "url": "https://arxiv.org/abs/2611.35233",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+      "url": "https://arxiv.org/abs/2611.35247",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "The Capitalist Origins of US Artificial Intelligence Research during the Cold War - Department of History – UW–Madison",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRDJYRWgyUWczQ2hMRGptbnB3WmEyWTIzVlZBdzBqdkFGS2xVQWlod1daVEFPTUtGNmhFcm8yeGFyUUtNVDRCT1lDZHJyMHEwT3lGM1E3TDVsQW81a3pkWkh6dHRTaThOQ2c0UHNRQQ?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 06:23:25 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Global Study Maps Divergent Artificial Intelligence Research Trends in Triple-Negative Breast Cancer - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHJnV0x1bURscWo2cFdjbHljYmpad0pCRGNzNFlWUTdORWZkaWRXSkktZFVCcUJNRkVVWmt5SGZ4MUpiazBzM0NCY013N3VQUlV2cHJDSF9mV3JpcVFUSmZTR0ZMOHdoaFB1Yl9ZVGR0N25jREE0YnNScGJHbk0zQWxxYk45eTlUNHFSSGIxai1wRU5ZZ3JHN3RuSXpZM1pNR3VqLUY4QXowa09YaVIzZmRmOEQ5SEl4ZU43TlZCU2NQYXc?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 09:14:09 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "WVU researcher putting AI tools to work to keep packages moving - WVU Today",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUFoTXFTcVY4b1ZmMXRFcS0xNnNMTl9RWjQ2TUxDZDRGRnhMUjdLMkxkNVhBRkdUVkg5TDk2RVhSa3hseEd6aGFmOV9SU09lcVlOY0xrUmR1VS1iX0Y2M0VGWXVEZndGWWZhRnl2Y2xyZGxGeFY2R2FYeHExNG5SaFZIcXkxV2pvaGRhRHpDaVFYZkpnckZCUGhWM0N1dzdZeHV4MlhyU3Jhak0?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 13:30:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "The Future of China's AI-Driven Internal Security - RAND",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5T1VhYXU2bzE1T3BDN19jYmF3ZnR0Z005MllwM0twWFQtYjdJVk9oRVBuTXowNFlfcGNVQVktMHotSWNsYlRGN2F1WTdKcGxxOE53ZzdnMXdqalBsZzVHZWdsdG1HNC1P?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 13:56:35 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
       "title": "A research agenda for integrating artificial intelligence in mitigation scenario workflows - Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUb3JjOFZLXzRBazBrdlVUQzJ6MUJtUlQ0ZF9tVkZRYVBZbmMtSHFTSElmYlhDMFZUUmVIVkdMV3pPTFppVXROVW8wSzZTenRTZGtwZWZfbHE1WktUZ1Qw?oc=5",
       "publishedAt": "Wed, 25 Nov 2026 11:18:40 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUJIeC1vSW1haTBGWHhaaVRWM0RGb3NXY0lfbFdUY1B5eUthU3pqRC1oWkpRWklqMjJJb1dXRDVBaVU5d0N0NXlxUkcyelhENjB4bGYxLUE0NHVudTktWUp0R1g5Z2c5ZnlydVJjNHl2Q1dkLVMwdDZaX0Y2cEE2clc4d1VlVFNHUld5QnBGaXhlMGxLSDNLSUIwT3pfejF4cnFWUnNtTUFqM1hGanRRSUE1OTZ0TkVDWnBUYQ?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 10:40:36 GMT",
+      "title": "The chemistry stories that mattered in 2026 - C&EN",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTB6Sl96OEM3bFE2NkQ3R0JuRmp0UVVuakN2UTRQa0tXMXpUbDdIZmxkM2VjSG1rdzJ3QzdsajVXLURUc0s1ZEpvWGREcDhlQmV0cWYxM1JlVlREdUJVMmdGeTI4QmZqNFpIbFRMQmhHbFQ0dEtyNTJWdU90OTZxdEY4RTI2elhWeEotbFlpdlZFTUhW?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 15:19:56 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "AI in Climate Mitigation Scenario Workflows - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjJRSEJwMVFYU09yV2xJTHVVWGJQSGpiYW5wMWFpOVI0Z0Utd3JxRGs4X01ZbWhZbkozaGdwdTBZZG00d1pzSTRKQV8yc21YcHZGR082dDBIUEp5X1E1ZXJudGZCS1RfWGpLbWRUaGdRWHZwYjRqTGRoOXkyYlF2Z2RQUXRmN3E5ZXdGXzNtbWVta0xmWGVLOXFoZXAzZExhTDFZX2lROUx3VmpYUVkxOQ?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 05:28:24 GMT",
+      "title": "Google DeepMind Engineers Are Quitting Over Pentagon Contracts. This Drone CEO Says Military AI Is Unstoppable. - Military.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZnN1ejNtN0RseHl5RE1aeDN5UXhQdnM2SHNZY3JuTVFwbU44M1hfek1jRXRzQU90c242TDBoX0JkYXhNZV9JSUR2RWlaVDFzM2h2WG5OeVB5QUsxa0tldjdmY0FXRkV0RGFOVW1UdjA3eUd4OHl4clpNSUIzX21TNW4zV09fMld4TndCQlAyczJJZ1VyUWxXM09jcUI1YnM?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 10:00:16 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Researchers Reveal Flaws in Widely Used AI Patent Data, Introduce More Accurate Alternative | Newswise - Newswise",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmU5WHQySGYxQVhCOTFhbnc5N3lUZFFGNzdRMHRKNVUxMHZiZUJzUTkyX2JRWnhvRG9YS3ZZclpJak50MGVTRHZQQ3JqUm95bjRvZVNaSmtSa3dPUzhZbk5IaDR4SVBrNF81aDBpT0M5RW9leGtPLVF3VGlfVlV4bUhfQ1VaSldrbVlURjdHVHpqY2pyTVVfejJxSHpYdl8yLXhMUDlqVFIwbjV1VnlrMG9tbjZUODRHNEtaSGVZQ1d3d9IBwgFBVV95cUxPMmU5WHQySGYxQVhCOTFhbnc5N3lUZFFGNzdRMHRKNVUxMHZiZUJzUTkyX2JRWnhvRG9YS3ZZclpJak50MGVTRHZQQ3JqUm95bjRvZVNaSmtSa3dPUzhZbk5IaDR4SVBrNF81aDBpT0M5RW9leGtPLVF3VGlfVlV4bUhfQ1VaSldrbVlURjdHVHpqY2pyTVVfejJxSHpYdl8yLXhMUDlqVFIwbjV1VnlrMG9tbjZUODRHNEtaSGVZQ1d3dw?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 17:15:00 GMT",
+      "title": "Europe advised to invest billions in AI to keep pace on research - Research Professional News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOERySGtxQVZHbFRCUDJKTkhhTUh3enhhY2pQbW4yUUQyZ2VJQ1ZrbVh1TkE2a0dFQ1pET2FNOWEzcFdZeld0YXNIRDN4YUlUVTdRcDhISWZ4U2JTaXFfNUR2MzRjR3VWaThNMkl5cjQyN3Z2VFpkaW5mUzFORDA1VlV0dU1MN21mbVBhb1R0M28wTnFLTloxdjNCQ0xHUnhBREw1VGFSNWZJdVkxeFBNNjdVVG4xVm5GUlhZMFRQY3hDcVFxRmY3ZkJqVnFUa2dweWlGOWlOYw?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 13:52:21 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 06:02:00 GMT",
+      "title": "Artificial intelligence aims to safeguard mother and baby during pregnancy - Exaudi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXhEcFY0ci1SZGpjMk9CZkszR09XdUlxbVhEbFV4SEwxS3poYmYzazdVMHB6dmpCZ2c5Y3lUUENTdW5BSi1TVjc5R2QzWHBjMk9hR1lOV2x1VnZhXzNYSURkT0ltOWRLMnpoWWxROGxjNXdLdGlhODZlcVhnN29KZ0FhYnUzcVNPSW5FTHg5NjJLZEZzbU91bEVB?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 14:42:51 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
-      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
-      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Theme 1.1: Uses and Challenges of Digital Technologies and Artificial Intelligence in Education - Concordia University",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2tTSHg0M3BVTWtENm56UGE5VXlJeDdoYzNzd0RjcVptSC1OVkJhOHIzTVFPZU5mc0ZweE4xWEY1Nms1a3RzT3lqUWM5S2JZb0h4ZjM4QjJSZndpTDdseXFFZkYwaDVPYWFkbHNCTzBhNWRFRGZJQVNuS3pKajktbVY4cmw?oc=5",
-      "publishedAt": "Sun, 29 Nov 2026 06:30:19 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial Intelligence Helps UGA Researchers Transform Agriculture in Georgia - Morning Ag Clips",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVNDaWRUWjdxU1d2SWR5T0l0Rmg1Vzd0bTZjV1FpY2JRSHN1SFlmTGJ1ME9meVNFQW1BUWhEZTJtSzRJNDJxWVFqams2NTVJN2VjRWYyYkl1XzFqSE11V1RCbmpyRmxVUEhuSGRKS0lBMGZNdGw3QmtXS0pGUkh2dDR4WmYyS25OREMyWTRLZ1RTcWRYTVk4eHp6c0IwOWdhZXh1RjdwdWZiRGNRN040?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 14:32:36 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good | Empire State Development - Empire State Development (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU05EZEh1Ym1xOVdtLXdvRTFJVmlIM3M5VEhJeHk3a2c0X2l2SEw4U1VvV0tHc3BYU3dTc2Yzd2lxcWRiN1NEdGRvX1dHNHYtelZFRmwwaGpzRWhHWWYxNXE2V3ZZWVRnU2FZejZ4MWpLUlFESmJhTjhpci1XMFpMUGk5ekJ2NGVJd1VoeF9KUm1aOVctRjVHUWpoQjVObWJTSUNMZlhGTE5TSGEwUGZ2bjV6b2FGUQ?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 17:15:00 GMT",
+      "title": "Nature Machine Intelligence Study Advances Self-Driving Lab Autonomy via Executable Workflows - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWk5LT2Fkc1RaMVIySDJGUFVkTlRBbnhGaFBzSC1xUzZLWVZrdjBWeDJObnNIQ0pEWEowdW9aWUhYWFNsQ21xd2ZfNG9xTUVFUHBWSmIxY0dWRDEyX0VCdW1mWUtGTzl6V0paTVd0VGZsWmt0TnFxcThRSVpuTEtXVW4yZ0xYVk5OcHF1b0JDRWwzX1hDaFVwSkJ1WXQ5N1ZYWVEzcV9OWVc4Q2hXR29LYUZSRHg1dnF3b3c?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 09:38:29 GMT",
       "source": "google_news_ai_research"
     }
   ]
