@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:40:02.878005+00:00",
+  "generatedAt": "2026-12-03T03:50:24.915916+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,64 +7,70 @@
   },
   "items": [
     {
-      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "url": "https://arxiv.org/abs/2611.38066",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+      "url": "https://arxiv.org/abs/2612.00004",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-      "url": "https://arxiv.org/abs/2611.38092",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "url": "https://arxiv.org/abs/2612.00012",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
-      "url": "https://arxiv.org/abs/2611.38105",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "url": "https://arxiv.org/abs/2612.00018",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
-      "url": "https://arxiv.org/abs/2611.38107",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "Relational State Memory: Remembering What Relationships Become",
+      "url": "https://arxiv.org/abs/2612.00020",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
-      "url": "https://arxiv.org/abs/2611.38108",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.00081",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
-      "url": "https://arxiv.org/abs/2611.38183",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+      "url": "https://arxiv.org/abs/2612.00095",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
-      "url": "https://arxiv.org/abs/2611.38190",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+      "url": "https://arxiv.org/abs/2612.00126",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
-      "url": "https://arxiv.org/abs/2611.38195",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+      "url": "https://arxiv.org/abs/2612.00191",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
-      "url": "https://arxiv.org/abs/2611.38214",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "Improved Wire Lower Bounds for Constant-Depth Threshold Circuits Computing Parity",
+      "url": "https://arxiv.org/abs/2612.00239",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "TesseraKV: KV Paging via Co-retrieval",
-      "url": "https://arxiv.org/abs/2611.38220",
-      "publishedAt": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.00262",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
+    },
+    {
+      "title": "Artificial intelligence and the future of public opinion research - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 20:03:11 GMT",
+      "source": "google_news_ai_research"
     },
     {
       "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
@@ -79,51 +85,45 @@
       "source": "google_news_ai_research"
     },
     {
+      "title": "House Examines How AI Is Advancing Science and Medical Research - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKUzFzc2dodDVwTkhGcjhWMVRzZGpKdTlkYWNpZEpjY2dmRll5M2g3bk50dFBqVkdnWDRZY3g0SU50bDk5VUZMaXhtNDdRZGlQT3hSa09MSG9QMHFBUmw3aWRkRWVRX3BZQ3Y4NFVsWnk1azhVa1E?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 17:25:25 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "‘Development is paramount’: Chinese AI experts reject US calls to slow research - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU1JnckR4UkdqVTZCNVpOWGZLTXFIb0RNYVhfSGZfRmV1dXF1alVWSXpPVmNjUWJpLUxWaHVQRXVOVzloYVhtR3dlbHFpUGgxRjZkYVBZMHVicG95MzdPc2g0OU1iZUVtMFpFMVVBNjFzRGtDX0ZDcHl3UkNZYk0yd0NpOEFQTkxCTnhrVms0VC16Ni1zTERGTjdnTFZKTUpCOEtUNXpvNUVWZFIxbktKbXpid3hUY3QzSEtSbmpmRFRLMUFs0gHEAUFVX3lxTE40OFRmVmtQSU80X3lRcHRUZVYxV01SNjlGQkFNZ3lRQlVZX3RNVVpBam5WVFpKNmlEZ0E5bEdqamhmdFJPdEc1UjM3a3czQlJQeThkMkpQRGgyZlRDclF5MTZIdllXWWNyYTY3WlpFRExEVEFxMXlBdk9fel9JTktTMmlKdUZSVWlpak5RcGpRU2dJUU1fczBHZjVRWTE2TG1CM2lRVU1ybWYwMGFiU3BtTUF4QlF1QTFrbWZWWURrUlRleng?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 01:30:15 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSGF0dllqc1JoZTRQTE1xeFItSzdJVkFjbG1oOWhxRU1ucTVINWs1Vl9nM2lGNVN4YjNMY0xfaTlkN0czQlNwdXBNa2lNNTN4MVdpcmpLcmxPZDdWTmNrQnk1OHU0MkdtWjlqYjNzY3VHX2Ftb2lON2ZtZTZJMnBXekgxS0lsdWI4TGVxdDVwR2tZQWkzcng5eFUwR2dXMDJaclJMZmhsMnNZMmdjbUlCVGEwOFh0WkQ1ZTRIanV4S2ZSZVBuNzc1RXY2cjc1OVJaclN1ZHl3?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 13:35:53 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
       "title": "Research Shows Small Hospitality Firms Can Make Artificial Intelligence Work on a Budget | Newswise - Newswise",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0k3dlF6ZFpkb3RGUV9Hb0xxZnJkNkd1dWctRjNSTWdNLW10aURvWG9YUm1WRmMwc2RLakxfLU8wYlQ3OEptSjVBREdfcmZLNlhaWVJ6NHRWZWtTZXUwY1IxQTBLUUtpbE9yREZIT19JUnlRWHhBcWhlNWZ4MkJlY1ZFTnZ6WG1zYlhwMHNxMmdWbEZTVWpRbzlBZUo4UWFvWFpRak5sMnk4empUa0w5VmRyNUNFTmZfWl9YQ01lc9IBvwFBVV95cUxPM0k3dlF6ZFpkb3RGUV9Hb0xxZnJkNkd1dWctRjNSTWdNLW10aURvWG9YUm1WRmMwc2RLakxfLU8wYlQ3OEptSjVBREdfcmZLNlhaWVJ6NHRWZWtTZXUwY1IxQTBLUUtpbE9yREZIT19JUnlRWHhBcWhlNWZ4MkJlY1ZFTnZ6WG1zYlhwMHNxMmdWbEZTVWpRbzlBZUo4UWFvWFpRak5sMnk4empUa0w5VmRyNUNFTmZfWl9YQ01lcw?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 22:10:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "New USC Study Aims to Develop AI Tool to Predict ICU Patients' Mechanical Ventilation Needs - USC Viterbi School of Engineering",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXJoNktIT196OVlRWjNWZy1HVUxnSTFRRDNaSHdsSDYwLTF2ZUlNX2FYWVNaUGgtdDBMU2pfOFNIYURRc0Vhd2FQOWVyelY1ekVROTRnb2xqMEtOQXJFNVJ2bTJJRVc1VEM2TFU4MGdkYnJjLV9fUGJadnpWbEltRmM5dy1mRHB1blBSUWJRZHlOQ1VvU0hRLVdiVnB4bjIzdFJIb3FOVkdWR3NnWllDTEdCRkp0Q2lQYk41WGZGWW1OM3F5NVVEa0JZWEJKWTA?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 19:15:28 GMT",
+      "title": "Word-of-mouth research club connects campuses to tackle AI and health - Northeastern Global News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YNHI1QVY4X2V1Zmp0T2tmUjgwVG9NUWhORVVCZ09WLUlIa25raWtJTUNYTzNCTU1QcUxaZllKRXdkYTlBY0pKVk41MHEtREp2dTFJYXJYWDlOTjdKWEV3bGZaT3JINVNmS2h1TGIwZUpKX3Vi?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 20:03:16 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Q&A: What can this AI tool tell us about our disease risk? - UVA Today",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSE81ejFZZjIwTVZHbTRkZ2QxYjI3b3VEd0pFRDBUa0JCdmkydmFyTU9xdzVrRTdDT29oSlRhTGhDZkVJckZ1N0FQaFN0SGMzTFpaclJWLUFNQ0s0T2VuNWRjamMzcGF6VDBHRU1UbGhRMWw4TGZWMnRmb1cyQ2F0V3ZpUklCV3FBeG51VQ?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 17:43:10 GMT",
+      "title": "Allianz, Multiverse Computing and IQM Test Quantum Machine Learning for Cybersecurity - The Quantum Insider",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVhIYVluV2JxM2NjZ3kyZDlFLWJUVmZwZGtFdGQtaUpLSGszcHB3d3lWMHdERVlvRHVONW5hSnpyc2hGSlU3a0NNY2J3ZVlZcWFUYnVFaU9VM3dhTjM3aXFiTzd0Zmsyb051MmhCZzJaTDJINmdZMENtUUg5anBGb1NqbjVoME9BSlp4bWdvdkpMOWFSVnpZM3VPZHJGVXBSM2Vnd1BPRWpXdU1G?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 12:49:48 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Maintaining Scientific Rigor in the Age of AI - The Scientist",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYVl6dEZuSXl0aWJFXzdoSk5qVkhIZXozSUdFcEcxMFJwS1RKM3lyeDV0OWdwQjd2TWwxcU5leW9KcmJaS3hNSVpDcnJSV0w0eWpMQTZyQjNDTDd2dFd2UjFkd2t1Y0pKOFhNejJBWmF4TGNCUVRveEp0bFNZTG5uUUczSU5yUkhN?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 14:00:50 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Global Study Maps Divergent Artificial Intelligence Research Trends in Triple-Negative Breast Cancer - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHJnV0x1bURscWo2cFdjbHljYmpad0pCRGNzNFlWUTdORWZkaWRXSkktZFVCcUJNRkVVWmt5SGZ4MUpiazBzM0NCY013N3VQUlV2cHJDSF9mV3JpcVFUSmZTR0ZMOHdoaFB1Yl9ZVGR0N25jREE0YnNScGJHbk0zQWxxYk45eTlUNHFSSGIxai1wRU5ZZ3JHN3RuSXpZM1pNR3VqLUY4QXowa09YaVIzZmRmOEQ5SEl4ZU43TlZCU2NQYXc?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 09:14:09 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "How Higher Ed Faculty View AI - Tufts Now",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03UUdHSTExUjREZEc1VGxsakV3ZXFrbUlBNmxkZjhIWjNrOEN0VXR5bzd4ajhUYkJzOXA1TnZ1TFZxSVhVSkJLUDV5U01Tc3pZZU11NEtWZk9uOXNPbDJ5ZG4ycUxMblUzTVBwUy1qdw?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 12:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXdwcXAtMHdYQUh3SHhWbTA0RkFGakI0Z3U0VlVWMXN6SWNDcXZYb2l0NnhBS1pkWEVhSlQxQWt0VU1ZcV9qWGNNU2t2cG1hSEt5TThGZ2JoUEFOY2dESkdnQUpWVVpwcDRSMW9KVklKYXVuUW9XVGc3d25VTTdDWXlGdHNJdnBLWFRzMGlVUXRjQVV5Sm5CMEh1VzlEZ3EwLXM2Z0ExRUxoMDZGdU5rTURqMTRDZnpCQzkzbTluYjBqN2VpamM3RQ?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 17:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "UC San Diego Students Build Campuswide Network to Accelerate AI Innovation - HPCwire",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGtvTjZ5VDI4cWdhazRkUFZWM280bEhLTllvY3VlR0UxaXhlWjI0REdzaS1pcWdUa0lFUXZkb3IzUUpUdmlmSUZFNVNiaDZWVVlDdlZQTmFJMEJwck5KdnJodkJMc0o5ZTVrZG5nOV9icVB0czhnQUlvV1J1cXBDTmFzT2VJVkJRbG5aQWVWVzVJRmNBRzlyRG5ZR0FBNXk1TFEwbXo0c1RNS240QkpPM2VRWjlrMWc5?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 17:32:21 GMT",
+      "title": "OpenAI’s AI agent can shop, research and build websites for you - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTVxR3NBNzdneXdkZmFGaW5SVzlpeUFsMjl2dmpqRzNDZDJncUJfSGdBeHo5UGNROVVqTjhnQkJGajVZV2IyWWpwcWc2TWhQZjVnVkpaSmxzbWtmRUVYbjlXN2ZtWmZzZ1FvUUhncXJSTTdvRlAzZHJLWlZEZDJiVV9GOHozYXB4dmNzVkltLU5ReGlOOFg0djhvX0JDNnl4TXNzTFV3Vldfb3c?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 18:17:36 GMT",
       "source": "google_news_ai_research"
     }
   ]
