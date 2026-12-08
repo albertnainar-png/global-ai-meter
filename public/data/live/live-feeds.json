@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:23:05.276992+00:00",
+  "generatedAt": "2026-12-08T15:30:18.674388+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,75 +7,93 @@
   },
   "items": [
     {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "url": "https://arxiv.org/abs/2612.08013",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "url": "https://arxiv.org/abs/2612.08227",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.06375",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "A Common Decomposition of Errors in User Simulation",
+      "url": "https://arxiv.org/abs/2612.08240",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "url": "https://arxiv.org/abs/2612.06379",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "url": "https://arxiv.org/abs/2612.08245",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
-      "url": "https://arxiv.org/abs/2612.06384",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "Off-Policy Hindsight Distillation",
+      "url": "https://arxiv.org/abs/2612.08251",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "url": "https://arxiv.org/abs/2612.06385",
-      "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
+      "url": "https://arxiv.org/abs/2612.08258",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Artificial intelligence in healthcare at ADOPT AI 2026 - Servier",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmUUtpdnJsLUZGVng0UEZqT2t5eUlaTlpKNWZ4OXByTGFyWk1KS1RLeUxkWjhDdm9IYWpCbnQ3Tl9VX0dfckduUGgxcDdRbm5sU3N3NnMtdDd5VlJmYk51bk5Na2dkLXB3?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 12:30:00 GMT",
+      "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 22:11:09 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Artificial intelligence and the future of public opinion research - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
-      "publishedAt": "Wed, 02 Dec 2026 20:03:11 GMT",
+      "title": "NPS Board of Education rejects AI research study, amends abuse policy - OU Daily",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc2p5cFZfM3lKTlhuRTNtU3ZEdUVyM3dKMnR4R2lkU1FxV19oU0o4ZXd1LVQ4QlI0aG1uMnl1WEkyeWdYQjJZbXBlQ3VlNmh3SlFUQTVTYkY4M3dlM1EtNjlOMm5ma2ZpYmR4NVN1ZUZVVEtZRUVGVDlrbW9iNmxlcnZqaV9ENnRvOXh6NVBhZGpCNFhIRGJyWVkxRjdCaHVqenFMcFJHU2NWQ0dCZHlpV0tBQXNQMmlHbmtDZmQ4NFVuVlpPWk5WMk1aWGllN1RQNS1rSTNwWF9Sc0RraEN3dQ?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 03:52:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research - STAT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHNCcnRZVlQ0d3Y3dlJCSS1PRDViUzV1VEgtSThfa25EME5ENENZSU55dEF3eEJPNkx5bmlBT2pIVS1mTmh3d0pnYnpfaGt4RkhpTDlwT081U1c2YWl6eWs5WVY5Znpzd2pwWmRzZURIRDVzN3IxTGVzVktydFdjU3hBSDRpcG42RnAyRVNkdV8tTXdwclROT2ZpUmx6Zw?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 14:42:03 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Walter Reed Army Institute of Research seeks to develop AI tool to screen for adjustment disorders among troops - DefenseScoop",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHFYc3V3UUZxbFlIVnVoUzlIQm9tTFNDSEV4Y3p4UWVGeGlWUVh6RFhlMEhCQmZmVi16RTE2MUIxX2R3ajBUYV9YdDNLQnFQa1BROTkySkdFYTRkcTZLdlhsY18wdng2RFRRWW8tRHBaOXcyTjQ0QjQ2MUw4RUtlMEx6QUcycVRwUlplSg?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 23:01:40 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "UWF announces winners of inaugural Research Revolution Challenge - University of West Florida",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWFBMjBXajdmcG1HQ1VKTUpEbThfNk1ISTNzWGZqYTltWExRY05zd191R2Z3b2tnM25qX29RMGRzd0RISmtYV19hXzBFM1JxNmE5MTRuUFNqZkZzQjBXVC11NkMweXdmZjhrNzJfNmZ2OXphd0FUTWROZ3pUa3hhTjd3TkpkSks5UlEwdTQtMA?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 16:59:20 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -85,45 +103,27 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Apply Now: $75,000 for Research on AI and Employment - ICTworks",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSjdkcnFmcU1CNUpDNUE4cWZsdGkwN25LS2NrOENFUy1ZT1VLbXVWbVdhUlRCQ1hDY0YwZjYxQjNVbElDSkNLLUM3RllIYmh6LTlHcFV1dmpIcXdUWkdPM1Y0UjlKSzVoT1Y0d0lwRlR6YlRXQ3lHUkZlQ1dwazZXLQ?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 10:13:56 GMT",
+      "title": "ABMS grant supports AI-driven approach to surgeon evaluation and patient safety - Children's National",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjlteUNPVGlrNnVtZ0huZ0NsSjRScXVVX2JCcEFZeGZJN0RqcVhLY2lNZmpJYnZGZ1dMbkl4dGhaNXJISkl3VThxdS1jWGJaYmJYOVRZOFc0ZHh6Wm5KdzZPUDNwSnVMcWEyN1A4bkN3azU3WXUtU2dkeTdjLXJOWEdkUHZqS19XazBLR2s0Z2NwTjJSWTNXRHlZQW9JOUlqcUNyOHdSRG1pUWphTld6S3ktem5lSm1CNFR4cUkteUp6SUlILUlrUA?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 15:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Infiniti Markets and SteinRWA Advance Open Source Intelligence through the launch of Infiniti Signals. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcGNWZ0M3SkthVmxscEs2TjMwTnZLZFNBVTNZeFZGV1NhTjY4bDU4am40emR0Y0dGaEVaQkhTWE1YbF9uQW5sdzloZ3c4VzVFZnB1Y2Yta0hwazc1Si0zdnhkcnl2eEs3NmlTOEs3WkwwUmRuNk5qMzFZVTJnSDF4MDZMd1B1VHl0d1ZSNlllWjhkRFBCb21lMFBaX1E2Um5ObFdXUw?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 10:15:00 GMT",
+      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
+      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "New AI Model Creates Shared Map of Brain States Across Patients | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTZodHNwTWdNVjdZaFJvUkdJZ2FjSVZOMDBVaXhCMDRSaDAwU3Z5bFo3X0MydElTTHV2LWpZT0lKT3BDRUZHMHVPWnlYS3V2VGQyS3NjTks1NlRWcDBzWUlERjdBeXFYX3A4RzJzc3JqVnVCMElVSl8tXy1SbDhrYUdyS0FuRGZQUENzVlJfdzBiaV9JLUgySnV5LV9YZ9IBngFBVV95cUxNUTZodHNwTWdNVjdZaFJvUkdJZ2FjSVZOMDBVaXhCMDRSaDAwU3Z5bFo3X0MydElTTHV2LWpZT0lKT3BDRUZHMHVPWnlYS3V2VGQyS3NjTks1NlRWcDBzWUlERjdBeXFYX3A4RzJzc3JqVnVCMElVSl8tXy1SbDhrYUdyS0FuRGZQUENzVlJfdzBiaV9JLUgySnV5LV9YZw?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 13:50:00 GMT",
       "source": "google_news_ai_research"
     },
     {
       "title": "The Capitalist Origins of US Artificial Intelligence Research during the Cold War - Department of History – UW–Madison",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRDJYRWgyUWczQ2hMRGptbnB3WmEyWTIzVlZBdzBqdkFGS2xVQWlod1daVEFPTUtGNmhFcm8yeGFyUUtNVDRCT1lDZHJyMHEwT3lGM1E3TDVsQW81a3pkWkh6dHRTaThOQ2c0UHNRQQ?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 05:49:58 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Novo Nordisk Commits $250m to Robotic Research Hub and Biotech Incubator - Distilled Post",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWG1icEpOYjBaemRLNGhUTUxlV3hkY3lHTFdWYmRPTThtX3VTN2hzWjI5TW00Qng2dnJiWnJCQVRoU1NaNDZzUWJ4NHNSNlpZMWdxTmNXWFhWYzhZV3VvMVotdHBiVDAyQWVyOHA2MWdVV2ZFOGRQTFp5Ni1EaGJRSERVUlFKYmxIZGlfNG9Da3R1WmhfRl9FSURMeEw3ZU1UOENWWnB4VFluZw?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 10:01:06 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Google, OpenAI and Anthropic pause AI encryption research at NSA’s request - The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSUpTOVlVbnRBVTljMElYUS10Q0dWUGxlWXQwMUFsLWtZOC1id2Izb0tCa1J5aTVMUjhkcWZGTGdiREdxamxXVGd0R1FEZzdoREM5bWlXcUFRYzhvNDZDSkxlUzk5TjZGTV8xcXREbzlVUncxMFJ3ODZkSmxzakpRMjVZYzBXc3p1aDRKbjZ4ZmhQYnlNSUpiQ2h0QS1ESmphRkUwQzBqQUdWTFdK?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 14:28:13 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Liu Cixin on AI: Why Does Human-Created Artificial Intelligence Increasingly Resemble \"Alien Civilization\"? - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd3ZUY3d1TWFJc3RUNE9KYUlnNk9VNkhxa0lWMjhuS09UTV9sNHBoTkZtX1FSVklkODVzVVZ1U3FjbXVUamFEUDExS2g5Qm40cW5z?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 04:23:09 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "US intelligence agency considers restrictions on AI-powered encryption research - Riviera Radio",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUowVDJfeGZ6dFhmVHp2YjJtNF9JQjZWWnJCTEQ2OGhLYnBtb1B2Wm9ocnQ2Q3BSbnFGbEVqQlpYLVhuSERWRjY1eENtWVc2MkhwZXpRV0cxSzYwX29RcDJpay1EcWdfaEl5R3pSbG5LdlEwYkItTjZ4c3RURW01NGFUSUdzclBWdDhwekJ5ZEZNRFFmS2hkcGF5M3k2Z3JOd01UbUZaa3FNcTFYLUdqdjBxTzU5Q1N5M2xDbGNpRFdIUTFT?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 10:02:44 GMT",
       "source": "google_news_ai_research"
     }
   ]
