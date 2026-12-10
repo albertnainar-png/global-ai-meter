@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:55:46.591087+00:00",
+  "generatedAt": "2026-12-10T19:42:45.751908+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,87 +7,75 @@
   },
   "items": [
     {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "url": "https://arxiv.org/abs/2612.11856",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "url": "https://arxiv.org/abs/2612.11870",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "url": "https://arxiv.org/abs/2612.13959",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
-      "url": "https://arxiv.org/abs/2612.11929",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.13965",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
-      "url": "https://arxiv.org/abs/2612.11933",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "url": "https://arxiv.org/abs/2612.13974",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Call for research contributions on how social dialogue shapes artificial intelligence at work - International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWdieVBSckNwc2lON3VHcG9jNl9uNjItUGpHdjVfVEpVVmstLXQ3VmZJU2NsY0lweDc1b0VSZEwyTTlhMGxwSlRvRGNIcXkzN0ZkZE92MGJtZ1lCeURSdndtSUY3WWZDUjJ6T2RUT295Tnh2Y3B1eFNpNmVoOUVVMkhTWjh6NHpHVG9jUXc5bl9lSE9DaXRFSDBkMzQyOEE1SHc?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 16:55:56 GMT",
+      "title": "Singapore AI researchers release local laboratory for self-modifying artificial intelligence - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVRjR1c5UzIyOUZyRHNfZkNXbEZyUGNpQVJMZ1hYN0w4NlJuRlV6R3hhVE0zRWJheXkzc2Znd0VmNkJaTENzZkRoaG1ha0h4Ti1UeUllSEh4X2ZHaHRRMndxSWlfZmFtczhLUW5mbm5nNHJFeGhBb3JLZDZlMkxvLU54c08zelRfeURQZTczcXRJWTVxOERYRGw5QWpPYjRZX29zU0RmLXZwQTFrM3ZIM3IxSkhjbVNjY3RKZFhNMkhYOFI0QUpSY2w1UjRrdWM2ZzZKWEtpVHMyZw?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 07:24:37 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Designing deep-learning models that require less memory and power when deployed - MIT News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0Zaa280QWYzcTA5RkxFb0RCVzZ0THVONTg4STdkcTZ5NHdpRndkM3Z1eVJvbG5ab2R2alJHY0liREhtWnF2Ui1WQ21QbUhzeVlzYWp6aTI4X0d1T2xPejFyZkZXZVJoanhtekt2RFRKaGRJaUEzQklLZWJnR1FZYlhQYkRvWG1xS3d2M1J3ZEk4ZTdqN2YyLVpuaFA1TmNmbV80?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 05:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Researchers tackle three challenges facing artificial intelligence - Tech Xplore",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWjhicjVVNHlLZzd4eE4tMTQ2SUxDRHl0em1CSHFoTmpnT2pJc0dNSTFRZTdaQXd6YTB3TlhCWm5TTEdQV3pYUXAtS05RMU9kckgwU0pyTENfT0ZSUlFoTDd0YmtScENWdGI2N3M4eGZaY09nS2RKSWtYOA?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 02:20:04 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Americans’ Views of AI Turned More Negative in 2026 - Pew Research Center",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlJqTnYtRm1KcmFlWkVZWm5kZEotZng5TGxkekt5bEtITnlnN2VOZWg5VUxMRWdqb0t3d0tzZEFGZ2MzaVhWVjRaejhDbnlTR09OS0c0Z2dtVjlWZHNnTXluQWR1dFowU0JQb0JtQjg4Y3pfalRTaXY2LUVpRGptZUJYMFRLNHVPaWxFR0tMMUd1SV9JYlVIMUVBMGZsem51?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 14:59:46 GMT",
+      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -97,33 +85,45 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "AI and the future of research funding - Workshop insights - European Research Council (ERC)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHE0SlpLVy1Vb0NWOXc3eXlVOE13bVpyUDRFQmV1elF1NlAtZFM5YVBweEJYVlktT05DZnVzNGxVYzM0OGllZzlDY3NwYXZ0UlhzYTJyaXlXcTVQV3hJQmdaSEVLUC12UHY0aFV0VHFHYlFuVVJvZkR4bHU1dmNHM2IyQk4tYnJKMmdTZ2g1QTU?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 13:23:44 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Assistant Professor in Artificial Intelligence + Engineering - The Journal of Blacks in Higher Education",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hOXBpSFVUVUZzanc3c0R3R2ZzM2ZoUmI1Slk2QkZZVjNLNlgtSDJQbW0zcjB1OXhOREdodHZMd0xMbnBVbV9SYTZLb096TFYwVFJ5eUM1MTM1ZmFVZ0J3dGhadm12Mm9wYnBRVFN3?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 17:16:32 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "U researchers win six Utah AI Moonshot awards - The University of Utah",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXRKaUcxd1kzNTBBa3Z6MzJNckVpbEhvM2l5bEl0cFJ6V3ZJQktlSllneVliSVhMRHJCS0RYZ21ncUgxb25QTWJJeDRkTEI1X01LN3c5bk5KczA2YVBkbDlKMW51ZkttLXRMclB5cDRRTXlyTWNQNHVXX21PV2gwQ2pnOHVwWlBiQ1RpLWRUQVhzNmlaTFBr?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 23:08:04 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines - UC San Diego Today",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTdKV01qQ2ZTS2t0NURMRXpJTHBadVdqZmdQM09zaDdpUklfS0JtT3JiOGhWUlhzdTlTaUl5Q19KZ1k2RmtVQWZNTHZRT0FxVlRIbEtXTlV1VU9XaWdaRFVnQkUtX2VMdWEyaWVCLUNDaFJ5bEc1VVlnSXhZMTFsalZoNVNCcGlrN2Y4dkRQUEVqR0t2SGpTeTZ5R1MzT1FWeVVfQm1JMzd4cHdkQ1VMd2xSNGtPUTZaNUxhX3VyczBlQQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 21:24:59 GMT",
+      "title": "Artificial Intelligence and the end of human history?atha - European Interest",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYjE4X3kyaUxIUVpON0NlcVJtSWlrU3RTSzF6TzBCcS1NM2gxUWpTamhpdDR6X3lSRnc1TW9ndGd2clFxMG81b0JSelRZcTU2OHJ6bjNRMDJOa1htMGU4NnVqcC1GR005RGJQek8zZktsUnRjWHU1VEI5TmVkLUJJZm9oS0FZWEc2VlkxcERGZDRNRkE?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 17:34:42 GMT",
       "source": "google_news_ai_research"
     },
     {
       "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "UA Little Rock Doctoral Student Applies AI Research Skills to Second Meta Internship - University of Arkansas at Little Rock",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZm8yVWczSGRkZGJ1T0ZxQXlrSEowOFlabnBXWGVPMl9hRVk4aTFmdFB5Zjl4NXZUNTBsOE1scS1mZGFzbk81MkhRZjJkYWRSQlRKa3RyWldPMFpnR3ZvNzZqNjg0QVZDdmx5UTY4bnYzMW9ybFRrbTJwS21IbWZtT3dLd2RWckVtcl9UQzAxR2d2ci1jdnJHYkxHcUU3cTFuRWY5ckVIdEFQMUVCY05HRnBFN3BDeWYyS3c?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 15:13:53 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Call for research contributions on how social dialogue shapes artificial intelligence at work - International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWdieVBSckNwc2lON3VHcG9jNl9uNjItUGpHdjVfVEpVVmstLXQ3VmZJU2NsY0lweDc1b0VSZEwyTTlhMGxwSlRvRGNIcXkzN0ZkZE92MGJtZ1lCeURSdndtSUY3WWZDUjJ6T2RUT295Tnh2Y3B1eFNpNmVoOUVVMkhTWjh6NHpHVG9jUXc5bl9lSE9DaXRFSDBkMzQyOEE1SHc?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 16:55:56 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Artificial intelligence and the future of public opinion research - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 20:03:11 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "HPE Invests $10M to Advance AI Education and Research at the University of Houston - University of Houston",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3BFd003SG9obHRQVXpmaEh5WHZsampjU1o5SFpWanh1T0tHZnF4bkM3a1l3OWhFdzljVW9RZEcyQldtZFBuMklXLThUWEM5UGk2SWJtVjIxSHYwZVluYXlfOG9hSDRFcnBucHBoaExNUzYxVHI0NUJjN2dkOUQtWDZPN0dZSC11QjhV?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 19:59:58 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Google Expands Its AI Efforts in Oncology, Targeting Three of Cancer’s Biggest Challenges - Oncodaily",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Nd1M0a1QtVmYtUzRyQXdHSmlsMDhQTC1hZVZyX3Q5YmNQRkU1MklSTEhsOHNxeDJlUFhvOElRRlI3OFpHNmRPcDBiSUlsa0U?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 18:09:59 GMT",
       "source": "google_news_ai_research"
     }
   ]
