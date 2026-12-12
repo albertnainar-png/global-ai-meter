@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:54:37.600601+00:00",
+  "generatedAt": "2026-12-12T19:40:46.729008+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -9,79 +9,67 @@
     {
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
       "url": "https://arxiv.org/abs/2612.15599",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
       "url": "https://arxiv.org/abs/2612.15625",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "url": "https://arxiv.org/abs/2612.15631",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
       "url": "https://arxiv.org/abs/2612.15677",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
       "url": "https://arxiv.org/abs/2612.15697",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
       "url": "https://arxiv.org/abs/2612.15820",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
       "url": "https://arxiv.org/abs/2612.15841",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Personal Agent Market with Verification",
       "url": "https://arxiv.org/abs/2612.15861",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
       "url": "https://arxiv.org/abs/2612.15896",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Agentic Skill Attribution via Causal Graph Discovery",
       "url": "https://arxiv.org/abs/2612.15898",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 14:10:24 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "High school senior uncovers hidden bias in AI models for brain cancer - Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFREZlhWQXFiNnVTS09kTnVWMkM1Ym9sTGZSVDU1SW54b2Q4YnBjNERpR3pKOHBYVHhGNExtT1VvR0FxMm8zeWM4TGl5SXdobDNoRm5ENHNKNUIxWm9mWVVNa1NuYTVEUmpTR250dElvdVVCaGpMbDF4c3pHMEM0Qk56Wjg?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 20:00:02 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial Intelligence for Aging and Cancer Research Symposium - Temple Now",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObl9EdXRUbjJGNHNTOGRjV0xaNDY5aDlIWWMwbXB5TUE0dVU2Zlctb1JGVUVfMTRmekJha3VxMmliSTgzd3NSaEtTcjZuY3ZlUnFITU5HVGlyelljZDFIX3l5d1F5YTN3ZjlxYzN6b3JWOWZSM1NQR2lLNkVoREctTl9jTEhGZnVjdmk5OGxhZW5XSHoyUWczNWR6MG4?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 09:11:17 GMT",
+      "publishedAt": "Sat, 12 Dec 2026 02:10:25 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -91,21 +79,15 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Sun Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTDZ2bXFSZks4MnRaZUxnSzhCb3B6QS1pRXVONnRmUWJ5aGR4OHNiaW1wR0dNZGlhZTItZ0ZWbmd4MTNrRFhOWFdfVndoWTZPZXBIVXBkcUgzcTlzQzh2R1JJMDlGWnFmQjh2emV4SXVSSFZJa3NGV3JabTB1enpYVFQtZWNpcVJNQnVia3ZueDlDSklDV1ZDTEJJd2pRUDFqNDE1UkY3bFhfc3dkTF9tc3pIazI5QQ?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 12:33:17 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
       "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
       "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "title": "Anthropic warns that AI research automation risks are becoming harder to assess - Security Affairs",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+      "publishedAt": "Sat, 12 Dec 2026 18:37:13 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -115,15 +97,33 @@
       "source": "google_news_ai_research"
     },
     {
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
+      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
       "title": "Call for research contributions on how social dialogue shapes artificial intelligence at work - International Labour Organization",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWdieVBSckNwc2lON3VHcG9jNl9uNjItUGpHdjVfVEpVVmstLXQ3VmZJU2NsY0lweDc1b0VSZEwyTTlhMGxwSlRvRGNIcXkzN0ZkZE92MGJtZ1lCeURSdndtSUY3WWZDUjJ6T2RUT295Tnh2Y3B1eFNpNmVoOUVVMkhTWjh6NHpHVG9jUXc5bl9lSE9DaXRFSDBkMzQyOEE1SHc?oc=5",
       "publishedAt": "Wed, 09 Dec 2026 16:55:56 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Researchers from AI firm Anthropic believe that AI may become more capable than humans by the end of 2028. | via ANC 24/7 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGh6Vnc0cTgwNWtTUHhOQ2gzRUlOc0toTmlNUENTdjBUUExNd19SZTRlTmlUUnN0aHdETGxUR2tVS2Q0Q3FzcERKMFhwdDVGSFJMaV9RajdScEVPOU5DcTN5N3B3OS1mOXc4aVZ3SUFkOUdmVTRlZ0dKdVgxcVdjcU83dWRSMHY4UHR5TU9UN21jVjVrOEdxZlp0bjBxSnNlU0hNQ3FOSXVXZHlmQS15aWdTSGVOYTRKM19abGFaOXVWdmo0RTdxM24wZ252emFteVlSSGVn?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 17:06:21 GMT",
+      "title": "UAH-led $1M research initiative aims to put Alabama at forefront of AI-powered human performance science | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQek12SnFuYkU1TGRxbzktY00wM3EycjJ5VVRoOGhneG9adjM0M1BiWDlrQ0FUX2FoUkJhQ2l5U3ZTejhkbzVCcW5vVTdJcFBiNnItdGg4MGs2NUN6cUVSMGdKME9qTXpFLTJ2Nnd3YWRCMzFfZDFhekhvQnc1YkFSS3hQWmxtS3FhdzJ1THlmUFhlOFRJZ2RJSWxaeUE4UFg1ZWIyWU9VSHJOdkZhRWNJMG5xazF2cUlpcC1yenZicHhxd1hNSkFxX3NXVC1LeGNtWW1n0gHTAUFVX3lxTFB6TXZKcW5iRTVMZHFvOS1jTTAzcTJyMnlVVGg4aGd4b1p2MzQzUGJYOWtDQVRfYWhSQmFDaXlTdlN6OGRvNUJxbm9VN0lwUGI2ci10aDgwazY1Q3pxRVIwZ0owT2pNekUtMnY2d3dhZEIzMV9kMWF6SG9CdzViQVJLeFBabG1LcWF3MnVMeWZQWGU4VElnZElJbFp5QThQWDVlYjJZT1VIck52RmFFY0kwbnFrMXZxSWlwLXJ6dmJweHF3WE1KQXFfc1dULUt4Y21ZbWc?oc=5",
+      "publishedAt": "Sat, 12 Dec 2026 01:05:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "MLST Journal: Scope, APC, Review and Metrics - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTanBhQXpZcTFwUXJsNUpNUnpxVThxeGR6SGFFT2Rsbks0YnFqa2tMdHJra2hWQ08tU0ZpSjY2elY4VXhmVU96dEpGc2JUZmtvWUR2Qm1BUHA3c1NkRnk0RlZCa2xiemFOQ0ZHWm80SkM0eG8?oc=5",
+      "publishedAt": "Sat, 12 Dec 2026 11:15:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
