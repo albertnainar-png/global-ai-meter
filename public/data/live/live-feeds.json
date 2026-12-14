@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:06:06.252446+00:00",
+  "generatedAt": "2026-12-14T20:54:38.372757+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,63 +7,123 @@
   },
   "items": [
     {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "When Should Agents Build Reusable Tools?",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "From research to action: Education unions strengthen their response to Artificial Intelligence - Education International",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXRPblVXLUtTZHdFdkhKVnNsV3N3VjBZUWhvRUlfMl9tU2JlcUR5LURVYXRNc0E2b2k3Nk41a2VvSUsydHBWLWZ3dmFXNWZ6VUR6WTBmSVMtdDR6cGRveUxXMkQzT0oxSmxZZWdmQkViNjIxZng5RDJUTWFLMGJzSjdfZ2hrcWJDZXpZbTRpVUdnWUVwOGRQZldMbGhraE5TeElueGJnUmh4bG5GaUVrZFhxYkUydlZuNktmcUx1NjlnY0dOaVJqUw?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 14:03:20 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Senate Panel to Review Federal Super Intelligence Research Center - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsSDdTOEhQeHA2WmRqQzdwSmZqZlgzWnNBdXlERG5vWG03MjBsNTl3TzhpNnlYa2h0VGJMZE1TRmszYTk4S3lBbkVZbUFHU1V4R2NrN2tuUnhUUjhYMFB2TUROTUM1VHB3dEQtbEM3aXpJS3lBMjAyZThfdGlSQQ?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 17:28:58 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Science is pushing artificial intelligence while journals still use typewriters - Research Information",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVRyUnloa1gzbVNIei1jUEJVSjVPLUNjSGttRjlla1cwR1lfM1QwS2thREZqWTB0N2loRmg0aTZsbUphRnVBZ01VNFF5RWhvUGJrZWRXeDRPTHpTazdNNU5jWFJ3SEVtMm1ORVNSUXlzQmk2cXBZRWJ5RXNKOE02M0daMm5rR3dkc1F0cm5YRU8zSndWM0JXdHIxSzNUV0FnNHBIdGZxTWRnQW1za25TNkRQM3NHenBjSmJBczJ6YS1iTUpIeXhiRUpVOHY4d01CaWlnVg?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 10:57:49 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "A look back at the year in research on AI and work - MIT Sloan",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTWtYdjlDVnAwSVVDanlyb1M5eVoybFh3blE2Z3B3bmhIN3Ffc1VSZlUxN3kyRXhVeVoxVGhJODVNX20zckVVV3BlY0FNQTRrU2xOMElrRGVpRGFxRXRlYlFTWW1jR0dHZW5pYmtwZm9OM0c5ZDJoWkk0VlNiM1BidzF2WjdZaDZlZkl3?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 15:34:34 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "In Society and AI forum, faculty describe gains in speed and scale, along with need for safeguards against ‘slop’ - FAS Current",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdlZJcXBKeGlYazdIRFhRNEVFZ3VzTzRLRWNmSEVHd3IwbHBJZDBWc0tpWmltdmVUVktDeXJSRHNZNXdUYVB6QmxjYTRpbEc2YWtsQmZVcHFweHkwMHhVakZjYkdCSkI3Tll5WlQ2d0tEaDVTcUQxSTItN1FoR1VrbXQ4ckkzb1hyY29vNS1UMWV2Mk4wa21KeV9QTG45Zm5CaGoxbEpxREhrWE1INlJHX0JwRW10ODlQSERRSzMxX3hlZkgzWFRWUg?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 20:18:37 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
       "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
       "publishedAt": "Sat, 12 Dec 2026 02:10:25 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Allen Institute for Artificial Intelligence (Ai2) Research Internship 2027: Paid Open AI Research Opportunity in the USA - Global South Opportunities",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydm8wMmlkX0tPak9FZFdodWU4QUlaWXRFRDhVSURWOUYxT1dYMkl5Tk1Jb1ZkX1BidFNRMzgxMGhFVkdwNUkwdEk1WThQV25wSDExTEs5Z2VqYXR4NjgwbzU1Y01lLWM?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 13:31:00 GMT",
+      "title": "A deeper AI defense holds even when refusal is removed. - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd3dlMHVORHk4Nk5LZkpfQXZpY1NJZHBMMGM2dHdIamQ5eDNMU1V1d3VoYzh5R2VLY2VXSTNCWXVCSF9ZRTFibVhfRTZfbjV4alRaLVQ3MGR0emZzOTBfX3FfSGxPN2lzbURheGpwSV9vWEZsYXdaVVF1dnR4MHBhakhjVnQ0eXhLbmhRaGdqT3pMSzN4cEZZSWRwaVRhQ3JjVHYwV0pDWnFMMGQ3WFhUdm9DUXhIczJxQ0piQjZWUkVLQzM2cWdteU5Dc2J5Zw?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 17:01:03 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Advisors Can Use Morningstar Research in ChatGPT, Claude and Copilot - 401k Specialist",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1ZuQzFIUU5pYnNsMDhSNzc0eVh0TUo0dmVzVFJrMnFsd2ZSN3B2bnQ0R3FzcUlHWXpXUGJsX01Sbm9vWVRvM0g3MlRfNUNIcmxrUkpYNjA3dWN4bHdOSFB5WkdsZ2trUjV2MnQ5MEE4VkF2cm0xajlkaVVqaFVxaVp3?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 14:01:00 GMT",
+      "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnhXZ1pNQ1h3bXJMNEtNUjJDSDRfNWcxU0phbXZRanJLT3pUYTY5b3pLM082cENOajZFdk1laWI1bTlrb1h2THRfSS1QcXJGeWtRNnRVSkxsX1o0b21fUFBZaUR0WnJQZWdEcEo5RzQ5ZEIwRkx1YktqV083M1pMdnloQUdQd05hTFpPal83UngzZVliaVd2YmlVNk5fUzRxeXI5cWtOSGFCMjhTLW9aVjh1OHQ1alI5RDZj0gG7AUFVX3lxTE1OeFdnWk1DWHdtckw0S01SMkNINF81ZzFTSmFtdlFqcktPelRhNjlvekszTzZwQ05qNkV2TWVpYjVtOWtvWHZMdF9JLVBxckZ5a1E2dFVKTGxfWjRvbV9QUFlpRHRaclBlZ0RwSjlHNDlkQjBGTHViS2pXTzczWkx2eWhBR1B3TmFMWk9qXzdSeDNlWWJpV3ZiaVU2Tl9TNHF5cjlxa05IYUIyOFMtb1pWOHU4dDVqUjlENmM?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 17:30:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Singapore AI researchers release local laboratory for self-modifying artificial intelligence - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVRjR1c5UzIyOUZyRHNfZkNXbEZyUGNpQVJMZ1hYN0w4NlJuRlV6R3hhVE0zRWJheXkzc2Znd0VmNkJaTENzZkRoaG1ha0h4Ti1UeUllSEh4X2ZHaHRRMndxSWlfZmFtczhLUW5mbm5nNHJFeGhBb3JLZDZlMkxvLU54c08zelRfeURQZTczcXRJWTVxOERYRGw5QWpPYjRZX29zU0RmLXZwQTFrM3ZIM3IxSkhjbVNjY3RKZFhNMkhYOFI0QUpSY2w1UjRrdWM2ZzZKWEtpVHMyZw?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 07:24:37 GMT",
+      "title": "Huck Institutes' Annual T32 Summit tackles AI's role in graduate training - The Pennsylvania State University",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1Q1bHVuY2pkVlV1RnFXMWZSRXA1MDFzaDVMc3FjYzQxU0dENHV0ZkpST0duNFNXejlhUWdWQUVBRlF0clNWMERDQ1pXTkl0dHVpNmxya2tRbTBkV3hzeGxvZW0yeG1NaHRHbnZsdkZzck1nU3JjMXZqMUFDZGlTemtXLUhsZ0wwTmZOTDgzVXAxNERicEltdzBQUTBmMmFkbjF5bXZfSEFjY2lHSWk5WXk4b0psZjUyREU2YQ?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 14:05:41 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
-      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial intelligence and the future of public opinion research - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
-      "publishedAt": "Wed, 02 Dec 2026 20:03:11 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "New AI method finds people by focusing on key details | Newswise - Newswise",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDVzUjVqYUtGZnlvajV3aExNZktfbFlZR29MaUZma0JkLV9MbHRyWE1LZGJ6aExjV2psTS1VOEZiclRBc1NwLThjemdTOEdqRy1RYld6OWN6bVhqaDBCTklFOTMxYmN3RVFhTUhWZG1Ya094WFh5UzJNSE0wTEpxQU1nMS1veWJ2NFpMd3JrakLSAZABQVVfeXFMTVA1c1I1amFLRmZ5b2o1d2hMTWZLX2xZWUdvTGlGZmtCZC1fTGx0clhNS2RiemhMY1dqbE0tVThGYnJUQXNTcC04Y3pnUzhHakctUWJXejljem1YamgwQk5JRTkzMWJjd0VRYU1IVmRtWGtPeFhYeVMyTUhNMExKcUFNZzEtb3lidjRaTHdya2pC?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 08:25:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Call for research contributions on how social dialogue shapes artificial intelligence at work - International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWdieVBSckNwc2lON3VHcG9jNl9uNjItUGpHdjVfVEpVVmstLXQ3VmZJU2NsY0lweDc1b0VSZEwyTTlhMGxwSlRvRGNIcXkzN0ZkZE92MGJtZ1lCeURSdndtSUY3WWZDUjJ6T2RUT295Tnh2Y3B1eFNpNmVoOUVVMkhTWjh6NHpHVG9jUXc5bl9lSE9DaXRFSDBkMzQyOEE1SHc?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 16:55:56 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
-      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "title": "The promise and limitations of AI chatbots for mental health - UC Davis Health",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUpEOEU1UXZFT3diT3hScVZ4TUJ5d3F2YllRdmVhNDdsWGlKdGZiMXdhOGRxWjdqc2RNUnM4M21TT2l2ZFZzNXFCOHJ2RVBPVXZyTDR1TlZISGZrOVRBXzBTRzdSRW5SVFpZejdwRkhlTW1LanBVWV91ei1NcVd2enUtZC0zaVBoR3B2V1IwaWxzbkljZVEwa3V5bWtPV3Q4c3dzZG8zQ3drNmJ0UzZUdW5GQnRubTFjeUE?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 19:55:23 GMT",
       "source": "google_news_ai_research"
     }
   ]
