@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:54:38.372757+00:00",
+  "generatedAt": "2026-12-16T00:23:18.285343+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,75 +7,81 @@
   },
   "items": [
     {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "url": "https://arxiv.org/abs/2612.17451",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "url": "https://arxiv.org/abs/2612.17452",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "url": "https://arxiv.org/abs/2612.17453",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "When Should Agents Build Reusable Tools?",
-      "url": "https://arxiv.org/abs/2612.17463",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "url": "https://arxiv.org/abs/2612.19275",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "url": "https://arxiv.org/abs/2612.17495",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "url": "https://arxiv.org/abs/2612.19276",
+      "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "From research to action: Education unions strengthen their response to Artificial Intelligence - Education International",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXRPblVXLUtTZHdFdkhKVnNsV3N3VjBZUWhvRUlfMl9tU2JlcUR5LURVYXRNc0E2b2k3Nk41a2VvSUsydHBWLWZ3dmFXNWZ6VUR6WTBmSVMtdDR6cGRveUxXMkQzT0oxSmxZZWdmQkViNjIxZng5RDJUTWFLMGJzSjdfZ2hrcWJDZXpZbTRpVUdnWUVwOGRQZldMbGhraE5TeElueGJnUmh4bG5GaUVrZFhxYkUydlZuNktmcUx1NjlnY0dOaVJqUw?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 14:03:20 GMT",
+      "title": "House passes bill to codify an AI research resource - FedScoop",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAydHN1dHNCekRkYjFWcEZSYmtYM2RnTWNmcFFndGVyRUNUN2h1T2ltXzR1NEN1eko3MzZzeGFva3ZoWmV0Y0EyTzR4RDBWMjhUTFgycmVGNUV3UVBaVmR0OUNmVlBZdXRWb05KVlM0V19GUTk5MjNLWkY5S3ZSZw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:35:43 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Senate Panel to Review Federal Super Intelligence Research Center - Legis1",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsSDdTOEhQeHA2WmRqQzdwSmZqZlgzWnNBdXlERG5vWG03MjBsNTl3TzhpNnlYa2h0VGJMZE1TRmszYTk4S3lBbkVZbUFHU1V4R2NrN2tuUnhUUjhYMFB2TUROTUM1VHB3dEQtbEM3aXpJS3lBMjAyZThfdGlSQQ?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 17:28:58 GMT",
+      "title": "A new map of EU research separates AI specialization from publication volume - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5odEJHVzFFZHZXQU0yTkx4WklwYUtMbmJHWnNUUWFheC1JWDdqNTZqQWw3d2RKamNwcU1hSlZvWm1nU3pEbEY1dTZFTXl0N0xnY1hjSVk2TkJIX0gyRnlldklGN21WZVp3YVZpZkt3aw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:00:13 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Ole Miss Research Examines AI's Role in Consumer Decision-Making - University of Mississippi | Ole Miss",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmZscG1rVHFnYXd1YkhLSFZ3dG45dXdHUTZOMkhtZmhsOXN1TUp2UG11WkczOG50V2ptSGYtbEt3MlRyR0xYNHdpS2s5ZlB4RWJCRjl4YTc2UDFXdkpUR2Y1QjNrMnI0dUpVc2Z6cjZ4Zm1DZW4wZHppZE9xUWVHdU5mZzB5YkRUQTlvYWhWRWdLQzlaektGRWxBczRqRHZHZ2JRWDd6U2JiWUU?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 17:22:34 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -85,15 +91,9 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "A look back at the year in research on AI and work - MIT Sloan",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTWtYdjlDVnAwSVVDanlyb1M5eVoybFh3blE2Z3B3bmhIN3Ffc1VSZlUxN3kyRXhVeVoxVGhJODVNX20zckVVV3BlY0FNQTRrU2xOMElrRGVpRGFxRXRlYlFTWW1jR0dHZW5pYmtwZm9OM0c5ZDJoWkk0VlNiM1BidzF2WjdZaDZlZkl3?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 15:34:34 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "In Society and AI forum, faculty describe gains in speed and scale, along with need for safeguards against ‘slop’ - FAS Current",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdlZJcXBKeGlYazdIRFhRNEVFZ3VzTzRLRWNmSEVHd3IwbHBJZDBWc0tpWmltdmVUVktDeXJSRHNZNXdUYVB6QmxjYTRpbEc2YWtsQmZVcHFweHkwMHhVakZjYkdCSkI3Tll5WlQ2d0tEaDVTcUQxSTItN1FoR1VrbXQ4ckkzb1hyY29vNS1UMWV2Mk4wa21KeV9QTG45Zm5CaGoxbEpxREhrWE1INlJHX0JwRW10ODlQSERRSzMxX3hlZkgzWFRWUg?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 20:18:37 GMT",
+      "title": "From research to action: Education unions strengthen their response to Artificial Intelligence - Education International",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXRPblVXLUtTZHdFdkhKVnNsV3N3VjBZUWhvRUlfMl9tU2JlcUR5LURVYXRNc0E2b2k3Nk41a2VvSUsydHBWLWZ3dmFXNWZ6VUR6WTBmSVMtdDR6cGRveUxXMkQzT0oxSmxZZWdmQkViNjIxZng5RDJUTWFLMGJzSjdfZ2hrcWJDZXpZbTRpVUdnWUVwOGRQZldMbGhraE5TeElueGJnUmh4bG5GaUVrZFhxYkUydlZuNktmcUx1NjlnY0dOaVJqUw?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 14:03:20 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -103,27 +103,27 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "A deeper AI defense holds even when refusal is removed. - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd3dlMHVORHk4Nk5LZkpfQXZpY1NJZHBMMGM2dHdIamQ5eDNMU1V1d3VoYzh5R2VLY2VXSTNCWXVCSF9ZRTFibVhfRTZfbjV4alRaLVQ3MGR0emZzOTBfX3FfSGxPN2lzbURheGpwSV9vWEZsYXdaVVF1dnR4MHBhakhjVnQ0eXhLbmhRaGdqT3pMSzN4cEZZSWRwaVRhQ3JjVHYwV0pDWnFMMGQ3WFhUdm9DUXhIczJxQ0piQjZWUkVLQzM2cWdteU5Dc2J5Zw?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 17:01:03 GMT",
+      "title": "Artificial intelligence for peer review - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IRmM2VS1BWXdFOVlUQldYNFExejczMEhzX2JBUWpNdHZHQUozaUl4WV9GaDBuWE5LckdjSGVZRWdOLUdXbDI1eEh0NXhHWF8zZUNrYWZLSTNNbUM2M0NR?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 17:51:39 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico | Newswise - Newswise",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnhXZ1pNQ1h3bXJMNEtNUjJDSDRfNWcxU0phbXZRanJLT3pUYTY5b3pLM082cENOajZFdk1laWI1bTlrb1h2THRfSS1QcXJGeWtRNnRVSkxsX1o0b21fUFBZaUR0WnJQZWdEcEo5RzQ5ZEIwRkx1YktqV083M1pMdnloQUdQd05hTFpPal83UngzZVliaVd2YmlVNk5fUzRxeXI5cWtOSGFCMjhTLW9aVjh1OHQ1alI5RDZj0gG7AUFVX3lxTE1OeFdnWk1DWHdtckw0S01SMkNINF81ZzFTSmFtdlFqcktPelRhNjlvekszTzZwQ05qNkV2TWVpYjVtOWtvWHZMdF9JLVBxckZ5a1E2dFVKTGxfWjRvbV9QUFlpRHRaclBlZ0RwSjlHNDlkQjBGTHViS2pXTzczWkx2eWhBR1B3TmFMWk9qXzdSeDNlWWJpV3ZiaVU2Tl9TNHF5cjlxa05IYUIyOFMtb1pWOHU4dDVqUjlENmM?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 17:30:00 GMT",
+      "title": "Washington Study Finds Artificial Intelligence Could Affect One in Four Jobs - Dailyfly News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzNRY2ZrbkVfazBET1ZjUFc5cnhqTWlSTUcxNFNQNmZtS2RPSkhMZXNseVhOVGRxbG15UHFhRGM2d1h0OHk5eDh0bFM4OHRaVkYzR3Vad3VZbDhQQ014dTVUQjlSbU9LYmpyQnlHNllZZFZ1MHVRSUlNcUZOdkt0RHZNekFTeHByTnNNam4tYW9ZZVFYMERiZFpRMlFTUmw2NUZsTjljT1NfM2tRNkRIcFkyRQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 20:31:01 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Huck Institutes' Annual T32 Summit tackles AI's role in graduate training - The Pennsylvania State University",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1Q1bHVuY2pkVlV1RnFXMWZSRXA1MDFzaDVMc3FjYzQxU0dENHV0ZkpST0duNFNXejlhUWdWQUVBRlF0clNWMERDQ1pXTkl0dHVpNmxya2tRbTBkV3hzeGxvZW0yeG1NaHRHbnZsdkZzck1nU3JjMXZqMUFDZGlTemtXLUhsZ0wwTmZOTDgzVXAxNERicEltdzBQUTBmMmFkbjF5bXZfSEFjY2lHSWk5WXk4b0psZjUyREU2YQ?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 14:05:41 GMT",
+      "title": "Building the Future of Agentic AI: Cisco’s Research Partnership in Alberta - Cisco Blogs",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDRtcnFOLXlBSWQxNnNlRVJXTlNUY0cxa25RUnU2VlFQeUJqcUpxeWVYQWsxQnJLeDAxTmNPUDV0SV9ub0VCS0VmUDEyb1d2dE9reWFwWlp5QjRCS3dKYTFFeHEyRHdPOU02cDdtZTR6QUp2VG5HdmFqT3NpMWxqN1gzQkw1eUMyT0VramJhN3c5LTlvd3ZkTEpvU3FkYmps?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 14:27:56 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "The promise and limitations of AI chatbots for mental health - UC Davis Health",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUpEOEU1UXZFT3diT3hScVZ4TUJ5d3F2YllRdmVhNDdsWGlKdGZiMXdhOGRxWjdqc2RNUnM4M21TT2l2ZFZzNXFCOHJ2RVBPVXZyTDR1TlZISGZrOVRBXzBTRzdSRW5SVFpZejdwRkhlTW1LanBVWV91ei1NcVd2enUtZC0zaVBoR3B2V1IwaWxzbkljZVEwa3V5bWtPV3Q4c3dzZG8zQ3drNmJ0UzZUdW5GQnRubTFjeUE?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 19:55:23 GMT",
+      "title": "MSU rethinks sustainable packaging through AI modeling, research - The State News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTV93OEZ6c2V4VW5xWjZMWU5NZG56bm85ZkNTUVcxdTJTU0FMVEFtb2daTGZ1cEliSGZXOXVfdkVjbHRaWFBBOUJybDhwQnpUOVZwa1ZUMFVNMEx1MjJRV3Y1Nlh0MTdiX0JNM3Y2bHVma2dpX3NoWkQ4OUptOTNuMmZQTFltRGd2eUJLM2UzZk9pMlFnVTlpc1pFRGxWXzV6QVROWm1xTHlMRTRPY01FQmY3STMxODdLWldjNA?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 22:41:15 GMT",
       "source": "google_news_ai_research"
     }
   ]
