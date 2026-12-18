@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:58:17.489967+00:00",
+  "generatedAt": "2026-12-18T10:33:59.346455+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,64 +7,76 @@
   },
   "items": [
     {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "url": "https://arxiv.org/abs/2612.25247",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "url": "https://arxiv.org/abs/2612.27429",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://arxiv.org/abs/2612.25282",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "url": "https://arxiv.org/abs/2612.27533",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "url": "https://arxiv.org/abs/2612.25352",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "acumen: optimizing package-specific agentic skills",
+      "url": "https://arxiv.org/abs/2612.27552",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "url": "https://arxiv.org/abs/2612.25357",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "url": "https://arxiv.org/abs/2612.27557",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "url": "https://arxiv.org/abs/2612.25373",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+      "url": "https://arxiv.org/abs/2612.27575",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
+    },
+    {
+      "title": "Experiments show AI agents currently lack the ability to reason about science - STAT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU1XekNjYTVfeGp3U3lIdkMwN1RTMkxxalF2VXVDWEk3V1lpaURtdmNxdHMyMHpkbWdwRllPMUhFOWhESW5hbVRVc0pDS09sUGZqQUNQd1oyM1RlcHBiWk5XS1h5aXhkMjVKdDRGQkdtcEhvNTBKeTExMDFkRnBJbkR0S0haYm5ZVGJpbzdMYXFjRjJCeGN1ZmpqOXFnU2hnQTVDeFprTThadw?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 09:33:34 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "An Open Letter to Acting Commissioner Brenner: AI Is Already Reshaping Clinical Research, and Standards Are Missing - The Clinical Trial Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWmJfSlA3SWpQcHI3VmdoaWM2Z2IxNjYwU09nTkFMdkhua3lYWVRBWWdyUWZ0bUNkczEyaGJ0ODE3bDlablRrR2o4bTlGQnFHd0c4YnJpbWNtY0pMdERyTVJ2ZkZvQ1FzNks4RHdVdTdZNndUd3NlekJxbndUVFBtV3pKYnQ1WXlFUnF6bmxvanBzOVpGTzBPOGl2Rkt4azZ3MHlGMlpfSnFVZHg0X0l3NDZCZVVHNzZEaGNlQ1laYld0MWtydzNJYkpqUzFlYTVWdGVZSDYzcU05Tnc1RHNnRTZ6U2NfamRENHNFNGp5VG5HQQ?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 07:49:35 GMT",
+      "source": "google_news_ai_research"
     },
     {
       "title": "ASU grad puts artificial intelligence in motion - ASU News",
@@ -73,33 +85,27 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Researchers lay bare AI's limitations in biology at an international machine learning conference - STAT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmhDOFpkNEJnaG9WMFk4aWxmUnVpTl9OZjNTU3R4TVZad3g4WW5HREgxcVNTbWdRb05haFFPNGp5QVF1ZVQzdVZNTkpaZkxjUHFOTF9TRVQtWFBjT0NTMEZhR2hiTWZlUGwxTGt2SDZUQ2Q1UGxqdWVxRFNFcGM4NWxYdkJWSlpxd1JWUjc1Vk1LVk1HeXV3Vw?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 15:24:05 GMT",
+      "title": "SI Research, Measurement, and Standards Division - National Institute of Standards and Technology (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IVk9Fd05oM3JHQkdXRVUwcTdxN3dtRmxlTG5BVG9VV3RpNmpYOFRTNXhJbjdjVUVHMDZ6eFFjSzVGYkRYbWh3M09BdUh1RGVyU2hLZTB3Z0wwUkFSclhOUEdSY3V3UURTdUVJTGFDUllqOVVUYVNCcXNWcw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs - Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUGZlS1htTk9jMW95aThzY1BfdTc4VWZxNHJIOS1tUWZOVHVkUjhzM25ndzUxV3hMa1paVzBzbDVLVHZLd3ZXVmVuR0NBY296ZEh5ZjRIQTlkemhQVkh1SVNTRWxUOHN0V000eU1xVWFTNHQ4UVNTYmNkUUlVTFBZSU1sb0cyY3B4Y1BlRzdXOUZEM19qYXhEcTRpazhFLVFFalkzZWxISVVMZDQ5TE1lRkFLa0hpRWpwTW1V?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 20:36:31 GMT",
+      "title": "SKKU Researchers Pave Way for Personalized Sepsis Prevention in Preterm Infants Using Causal Machine Learning - Asia Research News |",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDRQVzNLa0Vib0xERm9mLTdreEk0VW80VFh6VWpEX25pdXowRmFPMHRpNmh6RlNDOGhCQlpldnVaVVRHNlJZOWMyUEtJNWlMdW95Q0JocG55c3Y4cmdEd0xxT1Fob05vRjQ3NFBJWVYtb0cwREhZWVJnckVsN3VGdFh0WjhWUGlxekQ2M2o0RWxzaFRZQ0FmMWVCVmNHWDl5U0JQMmtfNzg1TTlUTkxsTWZZYi0xQm16bGtheGJRUzE4Y2JT?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 00:21:50 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "House Passes Bill to Establish National AI Research Resource - MeriTalk",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3VzZFJmS1hCNmQxaGQyYVVoWkFjYWhlYmx4ZldMT1pEei1NTkFoOHVEVHRkQU9ha01PaUxSOXFFNzRMdjhhTE96Yy15ZW02VWhhXzF0bkc2YWtFbTBaalpnT0ZVOTR3U2o4Z1hqNjgzeEVyVEdOVUs3UEF5ZTRZMmQ4bGRPT0lhMHRUWnZKZ1BKVW1UVHFTSzhKRQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 18:35:09 GMT",
+      "title": "Finding a Cure for HIV with the Help of AI - amfAR",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSDVpR2xwM19EdWF6Qzl3NHpXcHZsVjdVOEQ2bTl2TTdXc1A1V2NIaHkwMkc4bHpjM29HLTQ3Y3daNUJpOHdHdDV3NmFCMHRMLVpKeXd0d0gtNnVBS2gyVDNDSEFXbkdTbG8xRXZna282bWpERWtnS09n?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 17:43:42 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "From research to action: Education unions strengthen their response to Artificial Intelligence - Education International",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXRPblVXLUtTZHdFdkhKVnNsV3N3VjBZUWhvRUlfMl9tU2JlcUR5LURVYXRNc0E2b2k3Nk41a2VvSUsydHBWLWZ3dmFXNWZ6VUR6WTBmSVMtdDR6cGRveUxXMkQzT0oxSmxZZWdmQkViNjIxZng5RDJUTWFLMGJzSjdfZ2hrcWJDZXpZbTRpVUdnWUVwOGRQZldMbGhraE5TeElueGJnUmh4bG5GaUVrZFhxYkUydlZuNktmcUx1NjlnY0dOaVJqUw?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 14:03:20 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Science is pushing artificial intelligence while journals still use typewriters - Research Information",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVRyUnloa1gzbVNIei1jUEJVSjVPLUNjSGttRjlla1cwR1lfM1QwS2thREZqWTB0N2loRmg0aTZsbUphRnVBZ01VNFF5RWhvUGJrZWRXeDRPTHpTazdNNU5jWFJ3SEVtMm1ORVNSUXlzQmk2cXBZRWJ5RXNKOE02M0daMm5rR3dkc1F0cm5YRU8zSndWM0JXdHIxSzNUV0FnNHBIdGZxTWRnQW1za25TNkRQM3NHenBjSmJBczJ6YS1iTUpIeXhiRUpVOHY4d01CaWlnVg?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 10:57:49 GMT",
+      "title": "Conversational AI Tool Makes It Easier to Learn What Proteins Do and Uncover New Insights - UC San Diego Today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXlIVS1kanBiMlRRYWplbVg0eXZNM2NNTVoxdElEb2FwVmwyOHBnWTlzZ1Rhc3lrRWpuYkx0QTE3bTFGZTM3ZzRPdVpzYXNyWWxnMFVuMUhMUGgtdzJJVGlVUk55UGFnV0JTNmN6M0VNV0s4RmR2VDZwMWJGWHdySTMtM042T25ZVW1pN0I0dWRLZDlRUHpDRFp1MHRaQ3ZjT09ZUXc4Tkpqc1lzT3FsSHByYVRra1Zwd1E?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 16:03:50 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -109,21 +115,15 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Grants support You Chen’s AI research to improve care - Vanderbilt Health News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTJjRkp3YlBEZk5CYTdyZ19yOEhWUXRNMGFYVGg3VWVLNGNyQVM5MEhTS2RSejlnd0ZzWjE0T3FMSzN4MnNBd2VsWDIzVU93Q3FvNU5CM0VPU0stenNCVDlYQ2JLa1hOZlpaU1l0Ynczb1dsSVdDUThYRGZRWU96UlRCVFVLTlo0LTJZenpPcw?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 15:32:03 GMT",
+      "title": "15 Top Artificial Intelligence Companies in Berlin - Built In",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SaDQyVVFpQjc0SmM5eHlXdnROd0JQVnRqUnpIMlllQkdpbjh5ZXhZMWdkb05aM1VsVEppbl9jZUZSYXV0M3l2T1Q0TTNocE5BV2VOYzh0SjhWUkNhanlIcTNB?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 20:17:56 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Cognition to Acquire Security Research Firm Zellic, Autonomous Security System V12 - GovCon Wire",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFp2YWs4bmRXVVQyN0JBTVQ3MjB3b2VKOWRPdzBNc0VVeXhyemwyYVdZaTJ6UXo2QVdIcmJJUnZLa1MwV3JuV3lVWjVCUW1zOE5KMjZzb212S0ZfUzAzQmE4V3c1Yzh2QUNiTkdOcWEyZWNCVnp4MFQtcS1ES2Rnc0Q0SFNfYnlWeFJuODlOS1F2Q29zcnc?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 09:10:15 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial intelligence could uncover entirely new ways of treating cancer - The Institute of Cancer Research (ICR)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 00:05:17 GMT",
+      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
+      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
