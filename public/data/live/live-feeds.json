@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:09:25.711144+00:00",
+  "generatedAt": "2026-12-21T11:50:26.377345+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,9 +7,105 @@
   },
   "items": [
     {
-      "title": "FIU uses artificial intelligence to advance medicine and research - NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnB0UDhXQ25xbTNIUWV5UWZQa282bVZQaHJHVXd5cjhXRng0VU13aldTV3FKdzFlNnlmN3cyS0JuVHY1b3ZUa0FsMWtZTC1xWUpkZ3pQM3ozYkphVUZtMTUtdE9UOU4tcy1QWUFsRmN6Y2FhOWo5dmItZ3RnOWl4SGFR0gGHAUFVX3lxTE9UZXVZYkt5TFpWT2ZNajlFMU1hMHhsQzh2TlpCaFg1a3l0SllZY05Nc3A3Ul9wZ240bzZYYVhKZkJDYlYzbUlPWnBYVUYxQlpxbkVycm8za1RWSmpISkg2UXFFYktEckFYOVBqWlFfcmVITm9QSV9DVDE1OHBrNUYwWDhJcG1pUQ?oc=5",
-      "publishedAt": "Sun, 20 Dec 2026 03:19:47 GMT",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "url": "https://arxiv.org/abs/2612.29698",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "url": "https://arxiv.org/abs/2612.29743",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "url": "https://arxiv.org/abs/2612.29747",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 01:45:19 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Anthropic Places More Curbs on Using Models for AI Research - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOay1Sc09ndjRGZ211VW9iczV4WXgyamFISjVaYzNFRTJrNUJXN1NacExwSzBiNFM1Z0oxYW1KVHdXdW5ob1hDUXlrbzQ5MFNuRDhjZmhLcmRrMXJmSVNOOXdYajliX0ZubmxZOC1HajFOSlo0T0V2UlczR1BzWHpjdVdnX1o1c2Y1SXRwMzFYNGd0MWVMYVpEOG91b0M3OHVZd2FjcWZ4NnRzMFJrSDNTbUR1Tk5sbk4w?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 00:37:29 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "ADHD, grade inflation, school shootings and AI: What the research reveals - The Hechinger Report",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWnNWVGRrZ2dJMXFfZmlDQ1V3NFFyazdKbUczcnlpd1NmM2lpd25mMUoxeERCOWNhYmNTM1Q0NG1nNFAzLVN2ZGwtT2x2ZE1za180QkJ3Uk5ONWxJc0lF?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 11:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "ASU-affiliated research papers in several fields increased 30% in two years. Is AI responsible? - The State Press",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJPTmhJQ01ITVVkMzRuRzVaM3QxWHcxZFJIMF92X3dCcGNSSmNWZGE0Q1RNUk85cjhXV0U3MTZjdFFSV2RNc0lOSEdaX1A0ellBRW92cUpoWGZVcjBZNjBfaVlMY1lQNHlBMXRxTEpCa2ZaNDZBdWxqckw4R0tFMHFGcEFjNWJYMnFV?oc=5",
+      "publishedAt": "Sun, 20 Dec 2026 22:32:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Anthropic's AI research restrictions spark debate over safety, competition - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMmJTS0xabTRBN19hVnE5dFVnWUlLWDd5ZndRd2pyalBvaE5ZRHhwZ3psMDBQU3Q2OFZndTN0LThvM2lqN2x1LThCdW91NEdGc2ZKUGhJb0owcC1UUFFkcnlmS29CbTZUS2hQSmRxYjdhMUJDem56ZVFnWHBwZUhGSzBMUzRkZHdob1J0SWxhTGRBUVdGTGYyb1hJeTR1Yjh2TnFtc09pX0FONWdhV2VWUTRKcHFSZUYyQjRLbDRJZ3VlLXB4a21PMEVIdFZGS21yZzMzUnlBeUQ3aXFNcWdYZ0ZrcFR6dVhySmFOeFRKLV8zbUpq0gH6AUFVX3lxTFBMUGFrdUFxSXNrNlJpV0JuTWlNVWR2N2RiVjN0ZVlYbDJpeEJHbVhibDlneUlISmNOQ3ltUVNMV2tiRjIxeWtMR3FJejdZYTJuRWh3RFVpWlFhMGVRS3hwZE82dk1hQ0doTDZyRmkySmRoTXBkQTN3bmlZVUFab0ZyR3lqZUhQdXhOcTVrbUNtRDJ6WFNPdHhHbE9fcDVKQ2N0dGZsVXFSWXFmTVloeUg4N2Z1MFNxMTFQVzRBemRmRFJlWm8xVGF4dmI3OWFEdjZCZmVLTjNuS0RuOFI2ZVNmTEFoaE4ta0oyZXR6ZmppUHh6bGNCV2pEaHc?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 10:45:13 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "AI framework turns scientific papers into interactive tools for drug discovery - Drug Target Review",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3F4cmNjYUxYaE5teFp5Y09uU1NFb1dzSG1hUC1ISW9XOGZiNTNzQTVKcXVBaU1ONXVLSk5iNzRfZEltVmI3ZzVaRkJBUmY0RFVfZWhQOWxwalZCUUhvWTN0aFFkVU1ZZlZ6RktpbXVQdk9nZ1N2aFZ5YVhCR2F4SWN2dHJQRFJ4SzM3WDFFZ0Z4dDdPcmxTNVdJYUVneDRvWUJXSEVqeFhNanJYRFhvM01CWUpLaWNuTktIdHZla29lNE9rYnc?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 10:37:47 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -19,51 +115,15 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "FIU uses artificial intelligence to advance medicine and research - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDVKc1JTZDFjcW1NVXk0QXoyUE9JVHNHMEhCcW1ReF9lYm1zNEFpSndwVE9LaTgxVmtTY3pZcDRDUzloaTk5RGxaMzIwSGQtaGpkM1Njc05ZNmhhRlRhNzlQVDJjejB1dWFkcmtnRm9xRWFsWjFNMlVsekFJVExIcDZaNjA1cnZLaFd4VFFaeGx2UFE?oc=5",
-      "publishedAt": "Sun, 20 Dec 2026 00:30:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "ASU grad puts artificial intelligence in motion - ASU News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2dDX294Um43R19XR2psdGdOdFNsWE1yVDc0QWpSbE9yRjZVeUJyT0dHWUozZWZPV0lUT1NTckU4RjZkT2FXTHZFMlFxVGQ1ZlVLb0xWaVhKX2lRQTQxX0drOXVlNWIxVEdUUXNhTk9pRk1pTFRBQmkwZC13UGpud2xXT0RzdlNtMzVPcFhyNUx0WE0yOUNkSnRR?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 22:07:10 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "AI for Cancer Research May Speed Drug Discovery, but Hurdles Remain - EMJ",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnZfTFA5TTBjY3hTQXNMalp2MjFMWUFzOTdYZXZERTJnZEFlVEZsRXZmcXdheTNMcDBxZGRURVZhUmN3THFlU1VSallvY1RvUTBwRUQ1QV9OTGthV2VHa3hHZlJ5RVZZSGN1dXMzcWs0TVV5M1ZKemg2UnlKUGxyNFMwRDNIZmlycnJZOVBsdEhmdnBUcFBLUnZvZDFMMHFuRnkwTGpTdHZob1Jp?oc=5",
-      "publishedAt": "Sun, 20 Dec 2026 09:03:17 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
       "title": "Artificial intelligence and the future of public opinion research - Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
       "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
-      "publishedAt": "Sat, 19 Dec 2026 20:05:57 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
       "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
       "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NTU pushing AI research agenda - Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dnBZNDdTVW9yUmdiRUMwWUk1N25GNzNGQWE4Z0VzaUg5SHhXWi1zTnNtTnZPQjEyaXhUM2JIcEJ2ZzVWTTdieThjWEVxaFhKVmhucUh3SGFINEZ2aTRlbmpYdHYwZlIxbEtmTHZ1bTR6WHByVjl1eGZn?oc=5",
-      "publishedAt": "Sat, 19 Dec 2026 16:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
