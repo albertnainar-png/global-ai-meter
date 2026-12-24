@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:29:24.860873+00:00",
+  "generatedAt": "2026-12-24T11:29:31.545246+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,87 +7,81 @@
   },
   "items": [
     {
-      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
-      "url": "https://arxiv.org/abs/2612.35591",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-      "url": "https://arxiv.org/abs/2612.35695",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
-      "url": "https://arxiv.org/abs/2612.35709",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
-      "url": "https://arxiv.org/abs/2612.35713",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2612.35728",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "Rethinking Abstraction in AI",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
-      "url": "https://arxiv.org/abs/2612.35735",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
-      "url": "https://arxiv.org/abs/2612.35740",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
-      "url": "https://arxiv.org/abs/2612.35756",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "Reveal Policies in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
-      "url": "https://arxiv.org/abs/2612.35766",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
-      "url": "https://arxiv.org/abs/2612.35807",
-      "publishedAt": "Wed, 23 Dec 2026 00:00:00 -0500",
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "url": "https://arxiv.org/abs/2612.37956",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
-      "publishedAt": "Mon, 21 Dec 2026 22:13:02 GMT",
+      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVBaSGY1aDRyNmJ0WURad3pQd1ZtdXJKNzJEWWJDUFZuZVlMSVhzVEdmQVFYRE1rTGYtLW1fNjk3cTFiZjJ1TURxY2w1MDdQOXU1T3hNMThvVklvQmxTZXJXNTVacXFOVzREOFliakFDZVpkYTBzcHVjN0lUNWt2WUh4MFd4QzlBOUtZaS1jY2k5MVNBMlJ5eFRTWGg4Z1ZmZlNHSmppaWstbk5CYjdrVWtpSEI3c0l5Vmoxd09MM003dw?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "OpenAI makes safety cases mandatory for all frontier AI research projects - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2tVSmJLMEF0N2JUU0lrdXlNdnJLeVFMVFIta2VTckpCVEpsR1FJVmxaRVM4QzQ5NFFRN1NIUG5QVjhNYkN5UTdkMUN3NEgxeE13VVdkUUo4VFFWNzUzZV9HN1NLbmM1YmJ5MzF2VjktOFd0QVdHU0RaR19ieVN1R0ctRDJsNWZhV2Y3V0hRZUZ1UmluU2NrRUxMYWYwRXh5cGlEakFHektaMVFKRy1Z?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 02:05:00 GMT",
+      "title": "Enhancing undergraduate nursing students’ digital feedback literacy and AMI learning retention by using artificial intelligence - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43aUFCSXNrSG1BRVBKdnpRRFZCSmZHX2NIbGFucTUyZEIwTk1tQ1RkaGh0dVhzX0pJSEtwMmN2aWxoZ0twdHdQc3BHd21YT0M0NW9UbnNid3BHeWRHc21n?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 04:00:10 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Artificial intelligence ethics concern philosopher - The University of North Carolina at Chapel Hill",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEZieGNtZDJRUExCLXdZb19yNURLSkdVX0s2V2hlZm9UdnNhZGFQVTRvdHhfTF93ZXFWRjVXNjROLWRFUWpOYXFtclAyV0pTRkZsWFVuTkRqdktTODNwUHRPdUx2Wl9DYkpJS1VEbkxlY0trYXdFVUIwV01KSTFZb1BRT054dTJxNkpzV21DRlBsUQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "How AI grading affects student motivation - University of Nevada, Reno",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGpVUHZUaDM4Tm9BbnZiS1JQQWRKQ3loOXRaY0dQQmlXNXZGN0d4TE1wWWNFMXZsVkoxNDBRMlJGNGI0RXlsQktxYjR0VXkyRFdmbGx1UzRwd2otMENrMG1OWkJkTTdYNnM1YkVEbkJlVFZWY0VBVWliU1plOTNmX3h3?oc=5",
-      "publishedAt": "Mon, 21 Dec 2026 19:13:21 GMT",
+      "title": "Use, Perceptions, and Educational Needs Related to Generative Artificial Intelligence Among Undergraduate and Postgraduate Medical Students: A Cross-Sectional Study - Cureus",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMVhXbXlSMGRfT3k2YmUxaHBBZlMxbnJNR09XSlNtb1Y0cVVaM0VpV1lHS2sycU93Sk1OdE9Jc2ZtRGp2Z0tvb0hmLTBfcFJyVzlnOGlpVzFFY0x0VVFYQ0RXUWlyR2VDdjZmcWlabFNmTlJvazFoWVltYm8yMV8waWZ3VVZ1UFQ4YkJBTlJ6bkdVaXBwVUxxWi1YaWt3b3MxaVlPRVFaTy0xZkJNOV9rVUtQS3ZTeW43N2xYRWViejJ5dzVOaWNJbHpHMkYybjByQ3otMnExOGppekVpTXRyUk1wS1FRZHR3YUxfbHZQQXByc2l3Mzk1MDg5djBUdmZHYmd2d3NqVTdOOG1CbmFwQW1Vb2lYS3VUSE5aR3FNVWVuSkpqdUtV?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 22:56:37 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -97,15 +91,9 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial intelligence and the future of public opinion research - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
-      "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "title": "How AI grading affects student motivation - University of Nevada, Reno",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGpVUHZUaDM4Tm9BbnZiS1JQQWRKQ3loOXRaY0dQQmlXNXZGN0d4TE1wWWNFMXZsVkoxNDBRMlJGNGI0RXlsQktxYjR0VXkyRFdmbGx1UzRwd2otMENrMG1OWkJkTTdYNnM1YkVEbkJlVFZWY0VBVWliU1plOTNmX3h3?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 19:13:21 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -115,15 +103,27 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Monaco AI Conference 2027 to bring together experts from Stanford, Meta and beyond - Monaco Life",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzhzUENBNUhLOU8zRlJRQnpCUUNkT1pPYnVDaHRQZDB2ZVNWaVVESUNkQXpSNWtwYjVpQ2dRVnRCTEtCV0E1QXFMRjU5TVRiMzBBS2otQVI5WjRiUmVZOVlZNkVPT2JPQ2JpVGFZT1FOa1hhc0Z0ZkVBTUZfZWdhcG9vNWZVeGlyVHl0c1JsLXFYNGwzaDNqeGxkUHlKMkxUUzB5RWJ4b0o?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 09:04:46 GMT",
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
       "title": "Rutgers’ Artificial Intelligence Collaboratory Showcases Research at Board of Governors Meeting - TAPinto",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVk5CeFc1RFc2c3ZZQ0p6QWRsZE5qMm5TMzFwZ2hzUzJUczFSMVRILWdvNEdTWDE2bDNIMjc3N0tta3h3NUxtNEJOTFB0XzJ1ZFpxYTVDYjlDekI1RDJmYTRJS2RoNlpXcHdTLXdJeVpYcTZNemV5b0txNnRxTW5XZklzX29FR00ybUZwTXd3emk3b0FkanBibFhYQ212WWJCcm9LbVpycW9fU1VxZzV0Y2h1S2k4UHVvUmNiTlhhalExM3oycDllbTlkYVBuaWpKTXg5b1BXdks0bDZkbWoyUU5UQ2lyb3BTNmlpRW42a0duRmNCQVNqeUhGNDFCbmFiVWNsdGpB?oc=5",
       "publishedAt": "Sat, 19 Dec 2026 13:43:25 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Artificial intelligence ethics concern philosopher - The University of North Carolina at Chapel Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEZieGNtZDJRUExCLXdZb19yNURLSkdVX0s2V2hlZm9UdnNhZGFQVTRvdHhfTF93ZXFWRjVXNjROLWRFUWpOYXFtclAyV0pTRkZsWFVuTkRqdktTODNwUHRPdUx2Wl9DYkpJS1VEbkxlY0trYXdFVUIwV01KSTFZb1BRT054dTJxNkpzV21DRlBsUQ?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 16:30:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
