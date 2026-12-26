@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:32:24.607385+00:00",
+  "generatedAt": "2026-12-26T10:59:01.557087+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,93 +7,15 @@
   },
   "items": [
     {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Safe Automated Research",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "url": "https://arxiv.org/abs/2612.39836",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "url": "https://arxiv.org/abs/2612.39856",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "url": "https://arxiv.org/abs/2612.39857",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "url": "https://arxiv.org/abs/2612.39907",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
-      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.39937",
-      "publishedAt": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "source": "arxiv_ai"
-    },
-    {
       "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
       "publishedAt": "Mon, 21 Dec 2026 22:13:02 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVBaSGY1aDRyNmJ0WURad3pQd1ZtdXJKNzJEWWJDUFZuZVlMSVhzVEdmQVFYRE1rTGYtLW1fNjk3cTFiZjJ1TURxY2w1MDdQOXU1T3hNMThvVklvQmxTZXJXNTVacXFOVzREOFliakFDZVpkYTBzcHVjN0lUNWt2WUh4MFd4QzlBOUtZaS1jY2k5MVNBMlJ5eFRTWGg4Z1ZmZlNHSmppaWstbk5CYjdrVWtpSEI3c0l5Vmoxd09MM003dw?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 16:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
-      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
-      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Enhancing undergraduate nursing students’ digital feedback literacy and AMI learning retention by using artificial intelligence - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43aUFCSXNrSG1BRVBKdnpRRFZCSmZHX2NIbGFucTUyZEIwTk1tQ1RkaGh0dVhzX0pJSEtwMmN2aWxoZ0twdHdQc3BHd21YT0M0NW9UbnNid3BHeWRHc21n?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 04:00:10 GMT",
+      "title": "Bridging Artificial Intelligence and Renewable Energy: The Research Contributions of Dr. Dinah Punnoose - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUZPdjRPRnlpWlU5cTZPaGV6R0czV1BLLWZCSmxnY3NGaTNFMlZEN1FuN2ppZlg3b1hxTUgwT1lNV3NuRVJ6X2FqRkkyaWlSdU9meU9HYTBNbG5WUENULWw0LUdWN0NyT2ZhNXlUa1VOZnZzVWZJSDBOek5mLVhmVVcyTXVmOVlxVTY3TlFtU3doVkFhX01sMURJVXJ3dThXb0piUlpzMU1pNGJjUEtlWGsweUZuTUVmOVhwSWcyS1JnR1h2?oc=5",
+      "publishedAt": "Sat, 26 Dec 2026 05:49:36 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -115,15 +37,33 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "NIH Awards Morgan State $520,000 Grant to Advance Biomedical Artificial Intelligence Research - Morgan State University",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEViRnNjZG1JUWsxTUdYRG5fRnZQNWl0b1dKRU12V0xNZW5xeGFWMzlmRmliUTAtR3N3YVZPSmtLUG54YkpEcmpHb2xnZGVYd2d4VnJDdU9GdlhYemFYYWl3OVMzd0RlLUhaWmlINXZHVzRuUzlkaFIwSDJ4cXJGdHRLLVp6Wk5HeWNTQUN3?oc=5",
-      "publishedAt": "Thu, 29 Oct 2026 17:27:28 GMT",
+      "title": "Use, Perceptions, and Educational Needs Related to Generative Artificial Intelligence Among Undergraduate and Postgraduate Medical Students: A Cross-Sectional Study - Cureus",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMVhXbXlSMGRfT3k2YmUxaHBBZlMxbnJNR09XSlNtb1Y0cVVaM0VpV1lHS2sycU93Sk1OdE9Jc2ZtRGp2Z0tvb0hmLTBfcFJyVzlnOGlpVzFFY0x0VVFYQ0RXUWlyR2VDdjZmcWlabFNmTlJvazFoWVltYm8yMV8waWZ3VVZ1UFQ4YkJBTlJ6bkdVaXBwVUxxWi1YaWt3b3MxaVlPRVFaTy0xZkJNOV9rVUtQS3ZTeW43N2xYRWViejJ5dzVOaWNJbHpHMkYybjByQ3otMnExOGppekVpTXRyUk1wS1FRZHR3YUxfbHZQQXByc2l3Mzk1MDg5djBUdmZHYmd2d3NqVTdOOG1CbmFwQW1Vb2lYS3VUSE5aR3FNVWVuSkpqdUtV?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 22:56:37 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "This 12-year-old created an AI investment research analyst reachable via iMessage - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGxhWmZyMXZKQ215Mk5ZVlF1WTNDS19XaldTcWVoVTNhejFEOFNDQXpwbWRPSk12bENPRWdfbGk4VHRVXy1DeXkxN1d1ck1jVXcybU1WTnZId0RZSjctcGFBclQtS3NzWnU4Z0hxLUlUejdtZnFiZ1N6Nm9tZWloYkdpU2FLSHlNa2MzVG9jdG5sLVpJR1JycVowaHU?oc=5",
-      "publishedAt": "Fri, 25 Dec 2026 10:02:00 GMT",
+      "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 16:30:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
+      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Rutgers’ Artificial Intelligence Collaboratory Showcases Research at Board of Governors Meeting - TAPinto",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVk5CeFc1RFc2c3ZZQ0p6QWRsZE5qMm5TMzFwZ2hzUzJUczFSMVRILWdvNEdTWDE2bDNIMjc3N0tta3h3NUxtNEJOTFB0XzJ1ZFpxYTVDYjlDekI1RDJmYTRJS2RoNlpXcHdTLXdJeVpYcTZNemV5b0txNnRxTW5XZklzX29FR00ybUZwTXd3emk3b0FkanBibFhYQ212WWJCcm9LbVpycW9fU1VxZzV0Y2h1S2k4UHVvUmNiTlhhalExM3oycDllbTlkYVBuaWpKTXg5b1BXdks0bDZkbWoyUU5UQ2lyb3BTNmlpRW42a0duRmNCQVNqeUhGNDFCbmFiVWNsdGpB?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 13:43:25 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Advancing research on the Ethics of AI: A dialogue between UNESCO and emerging scholars in the field - UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWm9EVG9WUVF4UFlmZ3dVenR2MHFlUkF3VlBYTWlzUFd5YTZHb19hTVJWWTVra3NrR1lkZm1hZXRCT2FyeXd0QmVSMnVydkdsTzF0aEtpR05HRGZ2emJNb2xyZkN5UGFxODNzQVM2WE9RR0RPaVhYR0lOZnpzclhDMUFBOXhjaTJaWUxDRVRaTUJ4UlUwY281UmQ0M1FBLVQtMWM4dXliQ0tRSWtJVnF5VUg5WnR4QQ?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
