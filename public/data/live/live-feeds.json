@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:08:54.835451+00:00",
+  "generatedAt": "2026-12-29T12:33:57.316834+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,15 +7,99 @@
   },
   "items": [
     {
-      "title": "Spatial AI Helps Researchers Redesign Cities - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13Ymx4Uk9DVmgtM3VQWWpQbG1iX1ZzM2ItcmpmRG5iUFhPbnlLVV9aa2EwNnZObkstc3hrWWE2NlM3Slk2SXI0SURpWThkbmVoNUp4WlpiY1lKX2hBTno2NVI2UUpXb0VqaVVlV0U2S01RTHNEdDRkaXNR?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Penelope Chess: Two Paths to Victory",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "url": "https://arxiv.org/abs/2612.41536",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "url": "https://arxiv.org/abs/2612.41541",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "url": "https://arxiv.org/abs/2612.41563",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "A Tractable Circuit Zoo",
+      "url": "https://arxiv.org/abs/2612.41599",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "url": "https://arxiv.org/abs/2612.41603",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "url": "https://arxiv.org/abs/2612.41617",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "url": "https://arxiv.org/abs/2612.41627",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "url": "https://arxiv.org/abs/2612.41642",
+      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "arxiv_ai"
+    },
+    {
+      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 21:46:05 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Teach the Pause, Not Only the Prompt: Sequencing Artificial Intelligence to Protect Clinical Reasoning in Medical Education - Cureus",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcTJCTDU1V3F4VVB2YjhLT0loS3BTVVBHMUVyUmoxOER4SDVEZXhKeXpfQV8yYkxuRXk2bGVXa05OMWYtS2otWG5YdDNlWDlObVJsUElWcVA1TmppT19tdXpqM2paajZ2Qm16TkVYNUJBdS1GYkVmaElfQjVSZzJMRmRIbkRSWnJHWkFaM2I2ZkFqTjhHQ2lOOEEtQlVTSnJtMllwa01xYVFYR0tib3VWeFRTcFA5X1lUVHI5VF9EaWg1WmR1VjFreFdPUG1ERUpNb2hGSnE3by1HeVJ1aEdTY3R6RkdsTU5vT21WX0h4UFpKUQ?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 07:49:09 GMT",
+      "title": "As health AI exploded in 2026, here’s how researchers met the moment with evidence - STAT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHhTVVY4OFNfbGRhbjN3a25WUElfWFJhcUduOEhaMVpJQ0dEdkxXOGtDQ1M0d3Nwa1hoZVJianFleU5KWm50ZnY4RjlTR1NHUldxQ0N4Vk5vLUE4WWhxcm1HUDRPUGlpZDJHU2xVMVJoTkpMWFBfZ0FVY2tHZGFmT0tGaktPeG5tMi1Icw?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 09:32:30 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "New Elon Journal issue explores political communication and artificial intelligence - Elon University",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2Q2d3ItNzZFeTMwOWN1SzMyOVA4UzlhcG1oZEdia1lRVkQwN2trWVlrb2ZQVEJnU1BfZmFTbmxpYjl6MXdpRWgzTnNZVHhDZUc2akNwTm9WQXVjcHBQZ2ZVVDNJQmdQVTNwbWxndmJrN3FCa1VIOV9IbDA5MDlpZEt5clRTN2VJVE5DbE1WelBSMlhkenNYUWtPd0VyWVVCUXhWRHVGd2Z6VmYyVEF5dkdrNHh1ZjFzcWlPa2Z0SU8?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 22:30:32 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "AI and the Future of Research Communication - Communications of the ACM -",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVmFIZGtYTTVTVDJFclVJOGN2U3ZQZmpFcFVGVUQzdkowdHFSN0g4NFlVYmdzckRtRTZIUGhpQ0k2ZUQ2dDFOR25HZVBSSW1uQ2VGcEpSc0VHM084OENKQjJ2QjBTQ3BSRTVFX1BHbHJabDNQTUFQUm9neHZEZw?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 17:32:29 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 22:13:02 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -31,39 +115,15 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "2026 Zhongguancun Artificial Intelligence OPC Entrepreneurs Conference Successfully Held in Beijing: Gathering Momentum for New Development - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UeVFrdy14MXg1WDFQOUZBci1iQXhnUk10VGJmY1VidXNmOVFPQTFxRUxiRUFrZGViWEduNS1WSy1qS0ZDNDJ0ZmJjbG1XMHoxWV9z?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 08:22:13 GMT",
+      "title": "NIH to Refer Research Fraud Claims After AI Flags 740 Papers - Law Commentary",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGNoazBXZy1ZRm1IRFFqRUItSUphOU0wZ0tkUnFWM2ZMaHRsMzNCTmVIZ1pEeWdvUFRwQ3BQRU1JMm83cVdPSERFbENMcy0wcUhRNzd0RDhyVUZXTUpKQ0d2OUZCeTJNdVBFdU52dzhTbUFTUWdrdE1naFRyWGQ1WmI2M0dDYjRYV3Jxcw?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 05:28:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial intelligence ethics concern philosopher - The University of North Carolina at Chapel Hill",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEZieGNtZDJRUExCLXdZb19yNURLSkdVX0s2V2hlZm9UdnNhZGFQVTRvdHhfTF93ZXFWRjVXNjROLWRFUWpOYXFtclAyV0pTRkZsWFVuTkRqdktTODNwUHRPdUx2Wl9DYkpJS1VEbkxlY0trYXdFVUIwV01KSTFZb1BRT054dTJxNkpzV21DRlBsUQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NIH Awards Morgan State $520,000 Grant to Advance Biomedical Artificial Intelligence Research - Morgan State University",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEViRnNjZG1JUWsxTUdYRG5fRnZQNWl0b1dKRU12V0xNZW5xeGFWMzlmRmliUTAtR3N3YVZPSmtLUG54YkpEcmpHb2xnZGVYd2d4VnJDdU9GdlhYemFYYWl3OVMzd0RlLUhaWmlINXZHVzRuUzlkaFIwSDJ4cXJGdHRLLVp6Wk5HeWNTQUN3?oc=5",
-      "publishedAt": "Thu, 29 Oct 2026 17:27:28 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
-      "publishedAt": "Sat, 12 Dec 2026 02:10:25 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Review Finds Medical AI Agent Studies Rarely Track Patient Outcomes - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFFKWUt1U0RsZWdjNXZoaWpfeHpOblRVOTRocF9aN1VKeUhzVFpWcWJlUTlWWC10Z2lEc29kOVY4aVMzWFExTTdDUUFDNGs2b2RXUWxMVy1QTU1QTkVxMkE4QV8zdzR2bHo0ZVlGOEhNV1dKVHQwU3ROU2owRllTVW9nY19jYXpyeHp3bV83d2pNSGM3eUh3?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 07:16:41 GMT",
+      "title": "Teaching AI When Not to Trust Heart Scan Results - Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOGdOUzFRMm1ZLVllRnBYYzYzTHBNTVA1c1pVTjQ1aVlIN2FJS19CaU5GUGhpdDV5NFFJY1RWYk9RQzNPNzM1TkhmUVNjdFRtWU5TejdFUHJuZHdFUkNTekhUUkpNME43N1FrcXdsbUtrR0d0Sm1Xa3A0S2JWdFBoMg?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 12:00:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
