@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:33:57.316834+00:00",
+  "generatedAt": "2026-12-30T11:53:40.880186+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,63 +7,63 @@
   },
   "items": [
     {
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-      "url": "https://arxiv.org/abs/2612.41482",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Penelope Chess: Two Paths to Victory",
-      "url": "https://arxiv.org/abs/2612.41516",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
-      "url": "https://arxiv.org/abs/2612.41536",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
-      "url": "https://arxiv.org/abs/2612.41541",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
-      "url": "https://arxiv.org/abs/2612.41563",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "A Tractable Circuit Zoo",
-      "url": "https://arxiv.org/abs/2612.41599",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
-      "url": "https://arxiv.org/abs/2612.41603",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "url": "https://arxiv.org/abs/2612.45560",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
-      "url": "https://arxiv.org/abs/2612.41617",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "url": "https://arxiv.org/abs/2612.45601",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
-      "url": "https://arxiv.org/abs/2612.41627",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "url": "https://arxiv.org/abs/2612.45611",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
-      "url": "https://arxiv.org/abs/2612.41642",
-      "publishedAt": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "url": "https://arxiv.org/abs/2612.45685",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
@@ -73,9 +73,9 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "As health AI exploded in 2026, here’s how researchers met the moment with evidence - STAT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHhTVVY4OFNfbGRhbjN3a25WUElfWFJhcUduOEhaMVpJQ0dEdkxXOGtDQ1M0d3Nwa1hoZVJianFleU5KWm50ZnY4RjlTR1NHUldxQ0N4Vk5vLUE4WWhxcm1HUDRPUGlpZDJHU2xVMVJoTkpMWFBfZ0FVY2tHZGFmT0tGaktPeG5tMi1Icw?oc=5",
-      "publishedAt": "Tue, 29 Dec 2026 09:32:30 GMT",
+      "title": "Israel Aerospace Industries and Technion to establish joint AI research center in Haifa - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QU1VUVBoZUxOVzdNTzQ1SFNrQWdtck1SNTVqNGlWV3pNckNaWHVjeDhTT2NiQjFsNXB6NDdPcTdJNGdMY1BfNWQ1Vy1hNXFsRmY5Z1FHZHhtSHQ0RWZqMy1Bbk9VUVZaNjYwSw?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 07:36:05 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -85,15 +85,21 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "AI and the Future of Research Communication - Communications of the ACM -",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVmFIZGtYTTVTVDJFclVJOGN2U3ZQZmpFcFVGVUQzdkowdHFSN0g4NFlVYmdzckRtRTZIUGhpQ0k2ZUQ2dDFOR25HZVBSSW1uQ2VGcEpSc0VHM084OENKQjJ2QjBTQ3BSRTVFX1BHbHJabDNQTUFQUm9neHZEZw?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 17:32:29 GMT",
+      "title": "As health AI exploded in 2026, here’s how researchers met the moment with evidence - STAT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHhTVVY4OFNfbGRhbjN3a25WUElfWFJhcUduOEhaMVpJQ0dEdkxXOGtDQ1M0d3Nwa1hoZVJianFleU5KWm50ZnY4RjlTR1NHUldxQ0N4Vk5vLUE4WWhxcm1HUDRPUGlpZDJHU2xVMVJoTkpMWFBfZ0FVY2tHZGFmT0tGaktPeG5tMi1Icw?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 09:32:30 GMT",
       "source": "google_news_ai_research"
     },
     {
       "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
       "publishedAt": "Mon, 21 Dec 2026 22:13:02 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
+      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -109,21 +115,15 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
-      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "title": "What rice breeders see in the field that AI misses - EurekAlert!",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hckJhT3ZNSkVFLS1LRTItdG1fZXJndERzTWMtMWRlcFpCd3FoelM4RXh3MW0ycXIyNjRlZ3MyamRaMFZfOUZ3UGhiRjl2U3VUTWxTZzF6bXN2SUlR?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 20:51:24 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "NIH to Refer Research Fraud Claims After AI Flags 740 Papers - Law Commentary",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGNoazBXZy1ZRm1IRFFqRUItSUphOU0wZ0tkUnFWM2ZMaHRsMzNCTmVIZ1pEeWdvUFRwQ3BQRU1JMm83cVdPSERFbENMcy0wcUhRNzd0RDhyVUZXTUpKQ0d2OUZCeTJNdVBFdU52dzhTbUFTUWdrdE1naFRyWGQ1WmI2M0dDYjRYV3Jxcw?oc=5",
-      "publishedAt": "Tue, 29 Dec 2026 05:28:00 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Teaching AI When Not to Trust Heart Scan Results - Technology Org",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOGdOUzFRMm1ZLVllRnBYYzYzTHBNTVA1c1pVTjQ1aVlIN2FJS19CaU5GUGhpdDV5NFFJY1RWYk9RQzNPNzM1TkhmUVNjdFRtWU5TejdFUHJuZHdFUkNTekhUUkpNME43N1FrcXdsbUtrR0d0Sm1Xa3A0S2JWdFBoMg?oc=5",
-      "publishedAt": "Tue, 29 Dec 2026 12:00:00 GMT",
+      "title": "Artificial intelligence and the future of public opinion research - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
