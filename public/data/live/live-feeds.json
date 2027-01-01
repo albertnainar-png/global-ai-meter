@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:20:44.956832+00:00",
+  "generatedAt": "2027-01-01T12:50:20.771247+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -7,81 +7,69 @@
   },
   "items": [
     {
-      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-      "url": "https://arxiv.org/abs/2612.47202",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-      "url": "https://arxiv.org/abs/2612.47203",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-      "url": "https://arxiv.org/abs/2612.47207",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Machine Studying",
-      "url": "https://arxiv.org/abs/2612.47254",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-      "url": "https://arxiv.org/abs/2612.47265",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-      "url": "https://arxiv.org/abs/2612.47277",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-      "url": "https://arxiv.org/abs/2612.47348",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
-      "url": "https://arxiv.org/abs/2612.47351",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
-      "url": "https://arxiv.org/abs/2612.47402",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
-      "url": "https://arxiv.org/abs/2612.47488",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 -0500",
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
       "publishedAt": "Mon, 28 Dec 2026 21:46:05 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity - The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 09:43:18 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "The best of Phocuswright research from 2026 - PhocusWire",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IMnRJbE1UWXlzQkZPX29EMVlXaFo3VUJqcTJzUktIOUxmMlZvbjdvV0lLWWUxa2kxM29CVGt2WjBNTUtvSGNCRWtUd09fbVpjWDNjMDk2aGdlek9aam9jeTJfaEZpYXZIWUhGaDNXM0x2NElVR2lDWFFEZ2NXUQ?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 08:06:16 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -97,21 +85,33 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Perceived ability to critically evaluate AI outputs and self-reported research innovation ability among master’s students: associations through learning engagement and research self-efficacy - Frontiers",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBERmRQWml2NGFsZU9uS05qWnU2ZWdpR2pzaGcwMFpzZmIxTnh1NEh2V000T3RPeXNKazNnaloxajI4ZUZSTHNiNmJCS2NyWU92WThZOWNjQTBEQmM4WjV1Sm91amVTeWhLVlJaYXVPMWI?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 09:19:53 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
-      "title": "NEJM Artificial Intelligence Introduces AI-Augmented Peer Review: What Does It Mean for Oncology Research? - Oncodaily",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5neVdWa2Mxbml6Qy1wWVJWSVN0elo4Z2xCSlZKZXhSbWJJYmxVbE5ISzNDOXRsdGZhRWM0RmI3ZEtOSDMtVVhiTnQtc0pkZk03VXBBVWlSR2lVSkRCU240M3pVSi1KQQ?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 13:20:48 GMT",
-      "source": "google_news_ai_research"
-    },
-    {
       "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
       "publishedAt": "Mon, 21 Dec 2026 22:13:02 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "“AI should help us notice unexpected findings and ask new scientific questions” - BioSpectrum Asia",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzNuSXppWUlUSDVSaGRpM2FEQkk0eVk4S3ItalFtcnZBSTc1RTFUMXY0eGVfN1dwYm1veE15bW5UaVZpUG8yUzJLcFRkUnFWcDV1SHBmdl8tbGxlNTIwNTNNT19NQXZleFRfOXJxbHFua1lYdVA1aXJoQVZvSWRoX095RFBvZ0MtT1VaWUZLNnpCNnQ3UVhlY0dUYVh1RFdpOE4tMVVybFNEQjdJX2JGVkxKQ0JIdDZLLXBlYmdqOW1JbUR5VHcxVW92SkdHNzkyYnc?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 11:02:31 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Interoperability Institute releases MELD and PatientGen to advance open-source healthcare AI innovation - The Courier-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVkctdjcyTnlYZ2FXQTd4bFNJUllEcXRQZXNJYjRBc05nN3JrdUs5OXpRZkVqbW84aDI0ZnU4bU1ST1VQbVlzN3BzaVpYandXbDhrNy1McHlTWDNuUVI1aXktcG40MGJETE9nQkxucWZPLTN5R2JzYVAzZjA1bTl6SEZjQjFiYWJqNWN5TzgxT0tMYTFwSVFNZ0l0Yk5KY2I3YUtTWHFLWE82bnBveE1TMlhmTmE5ZmxJQm5wMmR6NHVtb2hQVy10Mm55RzN3aER6YmZzcXNHWHM1ZkJIODVhMFcwcG4xaVdCWUZCcHVGUGNJRWp4RUE?oc=5",
+      "publishedAt": "Thu, 31 Dec 2026 20:57:03 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Artificial intelligence ethics concern philosopher - The University of North Carolina at Chapel Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEZieGNtZDJRUExCLXdZb19yNURLSkdVX0s2V2hlZm9UdnNhZGFQVTRvdHhfTF93ZXFWRjVXNjROLWRFUWpOYXFtclAyV0pTRkZsWFVuTkRqdktTODNwUHRPdUx2Wl9DYkpJS1VEbkxlY0trYXdFVUIwV01KSTFZb1BRT054dTJxNkpzV21DRlBsUQ?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "source": "google_news_ai_research"
+    },
+    {
+      "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -121,9 +121,9 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 10:33:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
