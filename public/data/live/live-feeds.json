@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:50:20.771247+00:00",
+  "generatedAt": "2027-01-02T11:29:57.975651+00:00",
   "status": {
     "arxiv_ai": "ok",
     "google_news_ai_research": "ok",
@@ -9,67 +9,67 @@
     {
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "url": "https://arxiv.org/abs/2612.49216",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
       "url": "https://arxiv.org/abs/2612.49247",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
       "url": "https://arxiv.org/abs/2612.49257",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
       "url": "https://arxiv.org/abs/2612.49295",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "On the reliability of introspective self-reports in language models",
       "url": "https://arxiv.org/abs/2612.49305",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
       "url": "https://arxiv.org/abs/2612.49306",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
       "url": "https://arxiv.org/abs/2612.49312",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
       "url": "https://arxiv.org/abs/2612.49335",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
       "url": "https://arxiv.org/abs/2612.49351",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
       "title": "Discovering Covert Group-Conditional Behavior in LLMs",
       "url": "https://arxiv.org/abs/2612.49353",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "publishedAt": "Sat, 02 Jan 2027 00:00:00 -0500",
       "source": "arxiv_ai"
     },
     {
-      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 21:46:05 GMT",
+      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 15:44:00 GMT",
       "source": "google_news_ai_research"
     },
     {
@@ -91,39 +91,39 @@
       "source": "google_news_ai_research"
     },
     {
-      "title": "“AI should help us notice unexpected findings and ask new scientific questions” - BioSpectrum Asia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzNuSXppWUlUSDVSaGRpM2FEQkk0eVk4S3ItalFtcnZBSTc1RTFUMXY0eGVfN1dwYm1veE15bW5UaVZpUG8yUzJLcFRkUnFWcDV1SHBmdl8tbGxlNTIwNTNNT19NQXZleFRfOXJxbHFua1lYdVA1aXJoQVZvSWRoX095RFBvZ0MtT1VaWUZLNnpCNnQ3UVhlY0dUYVh1RFdpOE4tMVVybFNEQjdJX2JGVkxKQ0JIdDZLLXBlYmdqOW1JbUR5VHcxVW92SkdHNzkyYnc?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 11:02:31 GMT",
+      "title": "NSF establishes operations center for the National Artificial Intelligence Research Resource - U.S. National Science Foundation (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVZBSjRSTk1jemxJVWRDUzBfWUNuY09FUUsyU25tekdlaGh3bzlDcF9wZlFOZi1reEtNRWk0X1g0VVZRZHVfV2hRbWVMakRfaWtPYmc0QUtMaWlEQW5vaThDdjBEeTQwVnJiMkVXa1BGZWtaUTZpT0Z4MEZ6Y09uVVJoTnVPNmRfaHB3cDZmUQ?oc=5",
+      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Interoperability Institute releases MELD and PatientGen to advance open-source healthcare AI innovation - The Courier-Journal",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVkctdjcyTnlYZ2FXQTd4bFNJUllEcXRQZXNJYjRBc05nN3JrdUs5OXpRZkVqbW84aDI0ZnU4bU1ST1VQbVlzN3BzaVpYandXbDhrNy1McHlTWDNuUVI1aXktcG40MGJETE9nQkxucWZPLTN5R2JzYVAzZjA1bTl6SEZjQjFiYWJqNWN5TzgxT0tMYTFwSVFNZ0l0Yk5KY2I3YUtTWHFLWE82bnBveE1TMlhmTmE5ZmxJQm5wMmR6NHVtb2hQVy10Mm55RzN3aER6YmZzcXNHWHM1ZkJIODVhMFcwcG4xaVdCWUZCcHVGUGNJRWp4RUE?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 20:57:03 GMT",
+      "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGtlRnBuSVl1eVQxYm83SjRobHVHdnRFajNnZ09mWEZPR1g3SFlSdTBuQzlpUThFajRKSllvci1meHZTcVFBRXJQdVpsOXp5MU1mWE9rV3FSRXcwR0hoUlhYVGU1ZGVVZ1ZFVlZJNllUN1lKdnRhUkl0bGZrRHJrWmpfV0hHQmhoY1duQQ?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 22:47:56 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Artificial intelligence ethics concern philosopher - The University of North Carolina at Chapel Hill",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEZieGNtZDJRUExCLXdZb19yNURLSkdVX0s2V2hlZm9UdnNhZGFQVTRvdHhfTF93ZXFWRjVXNjROLWRFUWpOYXFtclAyV0pTRkZsWFVuTkRqdktTODNwUHRPdUx2Wl9DYkpJS1VEbkxlY0trYXdFVUIwV01KSTFZb1BRT054dTJxNkpzV21DRlBsUQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "title": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution - Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemVFNk9WRmhfaGp3YW1IRGJySDdpckJDeWxFSnlCOUtzQnhQQmV5X01xOUxLU0d4S1AxYlJGajNyU3pxQ2ZYeGMtUWdZOTRjbmVfOWlQV3RSTER2SUh2VlFSdnhyd1o4ZzhnWFpuUko3bUFRYkVtWXZTSHB1OUJtRURPcVBqNVVhR0x0d3lYOFk5cTZVMHFFWlJPX3dLVV9vYUVHZUdoTFlvZkQzOHZLWDIzUUNZSUtXdzRWLVhDRUhSc2VoT1htR05EaTN4V0HSAc4BQVVfeXFMUHN4Nm5Kdi1iWXJuaDdqc2FWNml3V0RxeWEycnBqajBQZG5Pd3MydUl5ZHMxcTBkc1lfOU5kRHlIa01hMEg3Mk1jZHVucUVBSmpuU1dHOHY0eDYyajBRR1cyZHpubDh6WmltWlRGQ2o3RzJ6Yzd3UGNZZHdRVnFscTNpRFpfay1iN20yY3RabTVkOFdoYk4zcjJ3MXRTVGwxX09aa1lPU0lVSnd0N2poS3VWbHZIeHdqS2tqWnMtRUpmZDZlR0oyTnVNOTd5Wnc?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 23:05:54 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "Pfluger Introduces Reliable Artificial Intelligence Research Act | U.S. Representative - Congressman August Pfluger (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SnhQcG55ZjI4SFdvV1ZkVEhYQnIxYVFsT2VMcGdkV1Y3ZmpYM1N0UE5EQXZueklrVmNTQUNpTHBQRE5MRkdqSzEwNU41MzdRTG16WHlUN1h0VXFBVzhCZzZ0eElWam84d0RNUExCdDAtUjdU?oc=5",
+      "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Israel Aerospace Industries and Technion to establish joint AI research center in Haifa - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QU1VUVBoZUxOVzdNTzQ1SFNrQWdtck1SNTVqNGlWV3pNckNaWHVjeDhTT2NiQjFsNXB6NDdPcTdJNGdMY1BfNWQ1Vy1hNXFsRmY5Z1FHZHhtSHQ0RWZqMy1Bbk9VUVZaNjYwSw?oc=5",
-      "publishedAt": "Tue, 29 Dec 2026 21:36:00 GMT",
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     },
     {
-      "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 10:33:00 GMT",
+      "title": "Artificial intelligence and the future of public opinion research - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
       "source": "google_news_ai_research"
     }
   ]
